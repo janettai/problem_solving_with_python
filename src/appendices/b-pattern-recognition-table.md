@@ -50,6 +50,7 @@ Every `kit/patterns` entry from the book, in one table: the signal in a problem'
 | two strings compared position by position | 2-D DP over prefixes | 22 |
 | subset with a capacity, each item once | 0/1 knapsack; one row, capacity loop going down | 22 |
 | a familiar pattern whose inner step is the bottleneck | combine two patterns | 23 |
+| stuck: no signal matches | restate → brute force → what repeats? → sort / monotone? → change viewpoint → easier version → two patterns? | 23 |
 
 ## By constraint
 

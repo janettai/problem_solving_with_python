@@ -77,7 +77,7 @@ function scan(A):
 
 ### Brute force, and the first bottleneck
 
-Try every subarray, `A[i..j]` for all `i ≤ j`, and add it up:
+Try every subarray, `A[i..j]` for all `i ≤ j`, and add it up. (From here on, `n` in pseudocode means the length of the main input, and the `n ← length of A` line is left out.)
 
 ```text
 function max_subarray_cubic(A):

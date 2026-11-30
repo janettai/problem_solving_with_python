@@ -86,7 +86,7 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 **4.** Two outer loops (i, then j > i), then two pointers: O(n³). Skip duplicates for i (against i − 1), for j (against j − 1, only when `j > i + 1`), and for lo after each match.
 
-**5.** Compare `A[r]` with `A[w − 2]`, not `A[w − 1]`: keep the element if it differs from the element two places back in the *kept* prefix. The obvious wrong version compares with `A[r − 2]` (the input position, which earlier writes may have overwritten). The stress tester (sorted inputs only) shrinks its failure to `[1, 1, 1, 3, 3]`: it returns `[1, 1, 3]` instead of `[1, 1, 3, 3]`, because by the time it reads `A[2]` that cell holds a 3.
+**5.** Compare `A[r]` with `A[w − 2]`, not `A[w − 1]`: keep the element if it differs from the element two places back in the *kept* prefix. The obvious wrong version compares with `A[r − 2]` (the input position, which earlier writes may have overwritten). The stress tester (sorted inputs only) shrinks its failure to `[1, 1, 1, 2, 2]`: it returns `[1, 1, 2]` instead of `[1, 1, 2, 2]`, because by the time it compares `A[4]` with `A[2]`, that cell has been overwritten with a 2.
 
 ## Chapter 8: Sliding Window
 
@@ -110,7 +110,7 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 **4.** For each trip, add the passengers at `from` and subtract them at `to` in a difference array over positions. The running sum is the load at each position; the trips work if it never exceeds the capacity.
 
-**5.** Build the 2-D prefix sums once. For each cell, clip the square to the grid, `r1 = max(0, r − k)`, `r2 = min(rows − 1, r + k)` and the same for columns, then use the four-corner formula. O(rows × columns).
+**5.** Build the 2-D prefix sums once. For the cell in row i and column j, clip the square to the grid, `r1 = max(0, i − r)`, `r2 = min(rows − 1, i + r)` and the same for columns, then use the four-corner formula. O(rows × columns).
 
 ## Chapter 10: Sorting as a Tool
 
@@ -128,13 +128,13 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 **1.** `first_true(0, n, i ↦ A[i] ≥ x)`. That's `bisect_left`.
 
-**2.** `bisect_right(A, b) − bisect_left(A, a)`, i.e. `first_true(0, n, i ↦ A[i] > b) − first_true(0, n, i ↦ A[i] ≥ a)`.
+**2.** `bisect_right(A, b) − bisect_left(A, a)`, i.e. `first_true(0, n, i ↦ A[i] > b) − first_true(0, n, i ↦ A[i] ≥ a)`. One edge case: if `a > b` the range is empty, but the formula can go negative (the stress tester shrinks it to `[4]` with `a = 6`, `b = 3`, giving −1). Return 0 when `a > b`, or take `max(0, …)`.
 
-**3.** `ok(i) = A[i] > A[i + 1]` on positions 0 to n − 2, with position n − 1 as the sentinel (true). It's monotone in the sense needed: if `A[mid] < A[mid + 1]`, a peak exists to the right; otherwise at mid or to the left. The first true is a peak.
+**3.** `ok(i) = A[i] > A[i + 1]` on positions 0 to n − 2, with position n − 1 as the sentinel (true). `ok` isn't monotone (a list can rise and fall several times), but the search doesn't need it to be: it only keeps the invariant that `ok(lo − 1)` is false (or lo = 0) and `ok(hi)` is true. If `A[mid] < A[mid + 1]`, a peak exists to the right; otherwise at mid or to the left. Where it stops, the list rises into position lo and falls after it, so lo is a peak, though not necessarily the first one.
 
 **4.** Range: 1 to `max(A)`. Check: `sum(ceil(A[i] / d)) ≤ threshold`. Monotone because each `ceil(A[i] / d)` can only decrease as d grows.
 
-**5.** When `hi = lo + 1`, rounding up gives `mid = hi`. If `ok(mid)` is true, `hi ← mid` changes nothing: an infinite loop. (On a list search with the sentinel `hi = n`, `mid` can even equal n and read past the end.) The smallest input is any one-element search where the answer is at the sentinel. Rounding up pairs only with the opposite updates, `lo ← mid` and `hi ← mid − 1`.
+**5.** When `hi = lo + 1`, rounding up gives `mid = hi`. If `ok(mid)` is true, `hi ← mid` changes nothing: an infinite loop. And `ok(hi)` is always true (that's the invariant), so once the range reaches two positions the loop never ends unless the previous step jumped `lo` all the way to `hi`. (On a list search with the sentinel `hi = n`, `mid` can even equal n and read past the end.) The smallest input is any one-element list: lo = 0, hi = 1, mid = 1, and it loops whatever the target. The empty list stops at once; `[1, 2]` loops when searching for 2 but not for 9 (the first step sets lo = 2). Rounding up pairs only with the opposite updates, `lo ← mid` and `hi ← mid − 1`.
 
 ## Chapter 12: Strings
 
@@ -194,7 +194,7 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 **4.** A level chooses where the next piece ends: try every end j ≥ start; prune any `s[start..j]` that isn't a palindrome. Record when start reaches the end.
 
-**5.** Counts should match: n = 4: 17 nodes; 5: 54; 6: 153; 7: 552; 8: 2,057 (counting the root and every placement, with columns tried left to right). Middle-first ordering often finds the *first* solution sooner, but doesn't change the count for finding all.
+**5.** Counts should match: n = 4: 17 nodes; 5: 54; 6: 153; 7: 552; 8: 2,057 (counting the root and every placement, with columns tried left to right). Middle-first ordering doesn't change the count for finding all solutions, but it usually finds the *first* one sooner. Measured nodes to the first solution, left-to-right vs middle-first: n = 6: 32 vs 26; n = 8: 114 vs 15; n = 10: 103 vs 25; n = 12: 262 vs 18. Not always: at n = 7 it's 10 vs 16, and at n = 5 both take 6.
 
 ## Chapter 17: Trees
 
@@ -242,7 +242,7 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 **4.** Maximize the product of probabilities: use a max-heap on probability, and relax with `p[u] × prob(u, v)`. It's correct because probabilities are at most 1, so extending a path can only lower its probability, the same property non-negative weights give ordinary Dijkstra (equivalently, run Dijkstra on weights `−log p ≥ 0`).
 
-**5.** Union in a chain, `union(i, i + 1)` with the new element always made the root, builds a path of length n, so each `find` from the far end is O(n). With compression and union by size, the same sequence stays shallow; at n = 10⁵ the difference should be large.
+**5.** Union in a chain, `union(i, i + 1)` with the new element always made the root, builds a path of length n, so each `find` from the far end is O(n). With compression and union by size, the same sequence stays shallow. Measured on the book's machine at n = 10⁵ (the n − 1 chain unions, then 1,000 finds from the far end): 0.93 s without the tricks, 0.012 s with them, and the gap grows with the number of finds.
 
 ## Chapter 21: Greedy Algorithms
 
@@ -258,7 +258,7 @@ Exercises that ask you to *measure* something have no fixed answer, since your m
 
 ## Chapter 22: Dynamic Programming
 
-**1.** `ways[0] = 1`; for each coin c (outer loop), for x from c to the amount (inner loop): `ways[x] += ways[x − c]`. Coins in the outer loop count each combination once. Swapping the loops counts ordered sequences (1 + 3 and 3 + 1 separately).
+**1.** `ways[0] = 1`; for each coin c (outer loop), for x from c to the amount (inner loop): `ways[x] += ways[x − c]`. Coins in the outer loop count each combination once. Swapping the loops counts ordered sequences (1 + 3 and 3 + 1 separately): with coins {1, 3} and amount 4, the swapped version gives 3 (1+1+1+1, 1+3, 3+1) instead of 2.
 
 **2.** `cost_to[i]` = cheapest way to stand on step i: `cost_to[i] = cost[i] + min(cost_to[i − 1], cost_to[i − 2])`, with base cases for steps 0 and 1; the top is reached from either of the last two steps.
 

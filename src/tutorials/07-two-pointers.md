@@ -222,7 +222,7 @@ Move the **taller** wall instead, which can look reasonable ("keep the tall wall
 
 **Move zeros to the end.** Read/write: copy every non-zero to the write position, then fill the rest with zeros. Keeps the order of the non-zeros, O(n), in place.
 
-**Partition around a value.** Put everything less than `p` before everything else, in place. Same direction (one write pointer for the "less" region), or opposite ends (swap a misplaced pair from each end). It's the core of quicksort and quickselect (chapter 15).
+**Partition around a value.** Put everything less than `p` before everything else, in place. Same direction (one write pointer for the "less" region), or opposite ends (swap a misplaced pair from each end). It's the core of quicksort, and of quickselect (chapter 15).
 
 **Closest pair sum.** Chapter 1's exercise 5. Sort, then two pointers, tracking the sum with the smallest distance from the target. The same pointer moves are safe, for the same reason.
 

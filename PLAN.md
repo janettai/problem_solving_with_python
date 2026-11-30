@@ -1,6 +1,6 @@
 # Book Plan: Problem Solving from First Principles in Python
 
-Status: **FIRST FULL DRAFT COMPLETE (2026-11-30): 23 chapters + appendices A–D, ~78k words, 114 Excalidraw-style diagrams, pseudocode only (no Python code blocks).** Every algorithm, bug and timing was verified with Python implementations in the session scratchpad (`ps/chNN.py`; diagrams from `ps/chNN_diagrams.py`). Next step: user review; then a consistency read-through, git commit and (on request) a public repo + GitHub Pages like the other books.
+Status: **FIRST FULL DRAFT COMPLETE (2026-11-30): 23 chapters + appendices A–D, ~78k words, 114 Excalidraw-style diagrams, pseudocode only (no Python code blocks).** Every algorithm, bug and timing was verified with Python implementations in the session scratchpad (`ps/chNN.py`; diagrams from `ps/chNN_diagrams.py`). Published 2026-11-30 at https://janettai.github.io/problem_solving_with_python/. Consistency pass done (cross-references, section references, kit/patterns ↔ Appendix B, measured numbers ↔ Appendix A, n convention) and every Appendix C solution stress-tested against a brute force (`ps/vc1.py`–`vc3.py`). Open: user review of ch 2–23; title ("in Python"?) and author line.
 
 ## 1. Positioning
 

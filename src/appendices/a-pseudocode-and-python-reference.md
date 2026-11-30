@@ -28,6 +28,8 @@ function name(A, k):            a function with its inputs; indentation shows bl
     a div b, a mod b            integer division (rounding down), remainder
 ```
 
+From chapter 5 on, `n` means the length of the function's main input (list or string) without an explicit `n ← length of A` line.
+
 Where a detail doesn't matter to the algorithm, the pseudocode says what to do in words ("sort A by end time").
 
 ## Translation table

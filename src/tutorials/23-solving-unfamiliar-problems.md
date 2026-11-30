@@ -156,7 +156,7 @@ For each problem, the first job is to name the signal and the pattern. Try that 
 
 *Brute force, out loud (2 minutes).* "Every pair of slots, one from each person: their overlap is from the later start to the earlier end. Keep the earliest overlap that's long enough. O(m × n), 10⁸ in the worst case: too slow, but correct."
 
-*Better idea (4 minutes).* "The overlap of two slot lists is chapter 10's interval intersection. If both lists are sorted by start, I can walk them with two pointers. At each step I look at one slot from each list; if their overlap is long enough, it's the earliest possible answer, since everything earlier has been checked. Otherwise, whichever slot ends first can't overlap anything later in the other list, so I advance that pointer. Sorting is O(m log m + n log n), the walk is O(m + n)."
+*Better idea (4 minutes).* "The overlap of two slot lists is the interval intersection from chapter 10's exercise 2. If both lists are sorted by start, I can walk them with two pointers. At each step I look at one slot from each list; if their overlap is long enough, it's the earliest possible answer, since everything earlier has been checked. Otherwise, whichever slot ends first can't overlap anything later in the other list, so I advance that pointer. Sorting is O(m log m + n log n), the walk is O(m + n)."
 
 ```text
 function earliest_common_slot(A, B, d):
