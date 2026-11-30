@@ -1,0 +1,314 @@
+{
+ "title": "Scanning [3, 2, 1, 5, 6, 4] with a min-heap of size 2: each new number is pushed and the smallest is popped when the heap exceeds two, leaving 5 and 6; the minimum, 5, is the second largest.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "The 2nd largest of [3, 2, 1, 5, 6, 4]: keep a min-heap of the 2 largest so far",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "x00",
+   "x": 0,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h00",
+   "x": 90,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 220,
+   "y": 69,
+   "text": "heap not full yet",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "x10",
+   "x": 0,
+   "y": 108,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h10",
+   "x": 90,
+   "y": 108,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h11",
+   "x": 134,
+   "y": 108,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 220,
+   "y": 117,
+   "text": "heap not full yet",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "x20",
+   "x": 0,
+   "y": 156,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h20",
+   "x": 90,
+   "y": 156,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h21",
+   "x": 134,
+   "y": 156,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 220,
+   "y": 165,
+   "text": "pop the smallest, 1: it can't be among the 2 largest",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "x30",
+   "x": 0,
+   "y": 204,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h30",
+   "x": 90,
+   "y": 204,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h31",
+   "x": 134,
+   "y": 204,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m3",
+   "x": 220,
+   "y": 213,
+   "text": "pop the smallest, 2: it can't be among the 2 largest",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "x40",
+   "x": 0,
+   "y": 252,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h40",
+   "x": 90,
+   "y": 252,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h41",
+   "x": 134,
+   "y": 252,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m4",
+   "x": 220,
+   "y": 261,
+   "text": "pop the smallest, 3: it can't be among the 2 largest",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "x50",
+   "x": 0,
+   "y": 300,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h50",
+   "x": 90,
+   "y": 300,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h51",
+   "x": 134,
+   "y": 300,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m5",
+   "x": 220,
+   "y": 309,
+   "text": "pop the smallest, 4: it can't be among the 2 largest",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 354,
+   "text": "green: the heap's minimum = the 2nd largest so far. Answer: 5.  Memory O(k), time O(n log k).",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "title": "Removing duplicates with a list membership test scans the growing output list for every element, a triangle of checks of about n squared over two; a set makes each check one step.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A hidden loop: \"x is in out\" scans the whole list",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "x0",
+   "x": 0,
+   "y": 60,
+   "text": "x = A[0]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 110,
+   "y": 56,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x1",
+   "x": 0,
+   "y": 90,
+   "text": "x = A[1]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s10",
+   "x": 110,
+   "y": 86,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 140,
+   "y": 86,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x2",
+   "x": 0,
+   "y": 120,
+   "text": "x = A[2]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s20",
+   "x": 110,
+   "y": 116,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s21",
+   "x": 140,
+   "y": 116,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 170,
+   "y": 116,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x3",
+   "x": 0,
+   "y": 150,
+   "text": "x = A[3]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s30",
+   "x": 110,
+   "y": 146,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s31",
+   "x": 140,
+   "y": 146,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s32",
+   "x": 170,
+   "y": 146,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 200,
+   "y": 146,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x4",
+   "x": 0,
+   "y": 180,
+   "text": "x = A[4]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s40",
+   "x": 110,
+   "y": 176,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s41",
+   "x": 140,
+   "y": 176,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s42",
+   "x": 170,
+   "y": 176,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s43",
+   "x": 200,
+   "y": 176,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 230,
+   "y": 176,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x5",
+   "x": 0,
+   "y": 210,
+   "text": "x = A[5]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s50",
+   "x": 110,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s51",
+   "x": 140,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s52",
+   "x": 170,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s53",
+   "x": 200,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s54",
+   "x": 230,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 260,
+   "y": 206,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x6",
+   "x": 0,
+   "y": 240,
+   "text": "x = A[6]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "s60",
+   "x": 110,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s61",
+   "x": 140,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s62",
+   "x": 170,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s63",
+   "x": 200,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s64",
+   "x": 230,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "s65",
+   "x": 260,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "n6",
+   "x": 290,
+   "y": 236,
+   "width": 28,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 360,
+   "y": 80,
+   "text": "red: elements of out checked by \"x is in out\"",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 360,
+   "y": 110,
+   "text": "green: x appended",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 360,
+   "y": 150,
+   "text": "0 + 1 + 2 + \u2026 + (n \u2212 1) checks \u2248 n\u00b2/2\none line that looks like O(1) makes the loop O(n\u00b2)",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "k4",
+   "x": 360,
+   "y": 210,
+   "text": "with a set beside the list: 1 check per x \u2192 O(n)",
+   "fontSize": 15,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

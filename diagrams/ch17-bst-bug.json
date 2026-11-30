@@ -1,0 +1,134 @@
+{
+ "title": "A tree with root 1, left child 0, and 0's right child 1: each node is consistent with its children, but the lower 1 sits in the root's left subtree and must be smaller than 1, so the tree is not a binary search tree.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: checking each node only against its children",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "shrunk failing input: root 1, left child 0, whose right child is 1",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "ee01",
+   "x": 146.82990784262964,
+   "y": 115.05153389413755,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -43.65981568525928,
+     49.89693221172489
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ee12",
+   "x": 102.0,
+   "y": 196.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36.0,
+     48.0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "ellipse",
+   "id": "en0",
+   "x": 140,
+   "y": 80,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "en1",
+   "x": 70,
+   "y": 160,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "en2",
+   "x": 130,
+   "y": 240,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 280,
+   "y": 70,
+   "text": "local check: 0 < 1 \u2713 and 1 > 0 \u2713 \u2192 \"valid\"",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 280,
+   "y": 100,
+   "text": "but the red 1 is in the root's LEFT subtree,\nso it must be < 1: not a BST",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 280,
+   "y": 160,
+   "text": "Fix: pass bounds down. Going left, the upper bound becomes\nthe node's value; going right, the lower bound does.",
+   "fontSize": 14
+  }
+ ]
+}

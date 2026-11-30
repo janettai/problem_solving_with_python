@@ -1,0 +1,133 @@
+{
+ "title": "Counterexamples found by the stress tester: earliest start first takes 0\u20139 and blocks 3\u20137 and 8\u20139; shortest first takes 7\u20139 and blocks 5\u20138 and 8\u201310; both get one meeting where two are possible.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Two greedy rules that look reasonable and are wrong",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "a",
+   "x": 0,
+   "y": 44,
+   "text": "earliest START first:  [(3,7), (0,9), (8,9)]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 70,
+   "width": 306,
+   "height": 22,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0\u20139",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 102,
+   "y": 98,
+   "width": 136,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3\u20137",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 272,
+   "y": 126,
+   "width": 34,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8\u20139",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "a2",
+   "x": 360,
+   "y": 80,
+   "text": "takes 0\u20139, which blocks both others: 1\nbest: 3\u20137 and 8\u20139: 2",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "b",
+   "x": 0,
+   "y": 170,
+   "text": "SHORTEST first:  [(7,9), (8,10), (5,8)]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 238,
+   "y": 196,
+   "width": 68,
+   "height": 22,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "7\u20139",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 170,
+   "y": 224,
+   "width": 102,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5\u20138",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 272,
+   "y": 252,
+   "width": 68,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8\u201310",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 380,
+   "y": 206,
+   "text": "takes 7\u20139 (shortest), which overlaps both: 1\nbest: 5\u20138 and 8\u201310: 2\n(found only on stress-test try 318)",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

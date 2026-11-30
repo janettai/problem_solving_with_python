@@ -1,0 +1,350 @@
+{
+ "title": "A tree whose longest path, 6-4-2-5-7 with four edges, bends at node 2; each node reports its height to its parent, and the sum of its two children's heights is a candidate diameter.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Diameter: the longest path between any two nodes",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "each node returns its height; at each node, left height + right height is a candidate",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "ce12",
+   "x": 284.3826238111394,
+   "y": 102.49390095108849,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -68.76524762227879,
+     55.01219809782303
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ce13",
+   "x": 315.6173761888606,
+   "y": 102.49390095108849,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68.76524762227879,
+     55.01219809782303
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ce24",
+   "x": 186.82990784262964,
+   "y": 185.05153389413755,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -43.65981568525928,
+     49.89693221172489
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ce25",
+   "x": 213.17009215737036,
+   "y": 185.05153389413755,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     43.65981568525928,
+     49.89693221172489
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ce46",
+   "x": 119.4000211999364,
+   "y": 266.95996608010176,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -28.8000423998728,
+     46.08006783979648
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ce57",
+   "x": 280.5999788000636,
+   "y": 266.95996608010176,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     28.8000423998728,
+     46.08006783979648
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "ellipse",
+   "id": "cn1",
+   "x": 280,
+   "y": 70,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl1",
+   "x": 324,
+   "y": 82,
+   "text": "h=3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn2",
+   "x": 180,
+   "y": 150,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl2",
+   "x": 224,
+   "y": 162,
+   "text": "h=2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn3",
+   "x": 380,
+   "y": 150,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl3",
+   "x": 424,
+   "y": 162,
+   "text": "h=0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn4",
+   "x": 110,
+   "y": 230,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl4",
+   "x": 154,
+   "y": 242,
+   "text": "h=1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn5",
+   "x": 250,
+   "y": 230,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl5",
+   "x": 294,
+   "y": 242,
+   "text": "h=1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn6",
+   "x": 60,
+   "y": 310,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "6",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl6",
+   "x": 104,
+   "y": 322,
+   "text": "h=0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn7",
+   "x": 300,
+   "y": 310,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "cl7",
+   "x": 344,
+   "y": 322,
+   "text": "h=0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 480,
+   "y": 90,
+   "text": "at node 2: left side 4\u20136 has 2 edges,\nright side 5\u20137 has 2 edges: 2 + 2 = 4",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 480,
+   "y": 150,
+   "text": "at the root 1: 3 + 1 = 4 as well here,\nbut the path need not pass through the root",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 480,
+   "y": 210,
+   "text": "red: a longest path, 6\u20134\u20132\u20135\u20137 (4 edges)",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k4",
+   "x": 480,
+   "y": 250,
+   "text": "one postorder pass: O(n)",
+   "fontSize": 14,
+   "strokeColor": "#1e40af"
+  }
+ ]
+}

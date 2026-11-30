@@ -1,0 +1,428 @@
+{
+ "title": "The subarrays of [2, -3, 4, -1, 2] as a triangle of sums indexed by start and end; the cubic brute force re-adds each sum from scratch, while the quadratic version extends each row's sum by one element.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Every subarray A[i..j], and the repeated work in summing them",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 120,
+   "y": 50,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai0",
+   "x": 143.0,
+   "y": 94,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 176,
+   "y": 50,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "-3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai1",
+   "x": 199.0,
+   "y": 94,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 232,
+   "y": 50,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai2",
+   "x": 255.0,
+   "y": 94,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 288,
+   "y": 50,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "-1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai3",
+   "x": 311.0,
+   "y": 94,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a4",
+   "x": 344,
+   "y": 50,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai4",
+   "x": 367.0,
+   "y": 94,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "al",
+   "x": 0,
+   "y": 60,
+   "text": "A",
+   "fontSize": 16,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "t00",
+   "x": 120,
+   "y": 120,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t01",
+   "x": 176,
+   "y": 120,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t02",
+   "x": 232,
+   "y": 120,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t03",
+   "x": 288,
+   "y": 120,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t04",
+   "x": 344,
+   "y": 120,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "il0",
+   "x": 0,
+   "y": 130,
+   "text": "start i = 0",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "t11",
+   "x": 176,
+   "y": 164,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t12",
+   "x": 232,
+   "y": 164,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t13",
+   "x": 288,
+   "y": 164,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t14",
+   "x": 344,
+   "y": 164,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "il1",
+   "x": 0,
+   "y": 174,
+   "text": "start i = 1",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "t22",
+   "x": 232,
+   "y": 208,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t23",
+   "x": 288,
+   "y": 208,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t24",
+   "x": 344,
+   "y": 208,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "il2",
+   "x": 0,
+   "y": 218,
+   "text": "start i = 2",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "t33",
+   "x": 288,
+   "y": 252,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t34",
+   "x": 344,
+   "y": 252,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "il3",
+   "x": 0,
+   "y": 262,
+   "text": "start i = 3",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "t44",
+   "x": 344,
+   "y": 296,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "il4",
+   "x": 0,
+   "y": 306,
+   "text": "start i = 4",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 440,
+   "y": 130,
+   "text": "each cell: the sum of A[i..j]\n15 subarrays for n = 5; n(n+1)/2 in general",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 440,
+   "y": 190,
+   "text": "cubic: re-add every cell from scratch\n(the sum for (0,4) re-adds all of (0,3))",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 440,
+   "y": 250,
+   "text": "quadratic: move right along a row,\nadding one element to the cell before",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

@@ -1,0 +1,710 @@
+{
+ "title": "A sliding window over [10, 1, 2, 4, 7, 2] with a decreasing deque for the maximum and an increasing deque for the minimum; the window shrinks whenever max minus min exceeds 5, and the longest valid window is [2, 4, 7, 2].",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Longest subarray with max \u2212 min \u2264 5: a window plus two monotonic deques",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "A = [10, 1, 2, 4, 7, 2]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "w00",
+   "x": 0,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w01",
+   "x": 44,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w02",
+   "x": 88,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w03",
+   "x": 132,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w04",
+   "x": 176,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w05",
+   "x": 220,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx0",
+   "x": 300,
+   "y": 79,
+   "text": "max deque [10]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn0",
+   "x": 500,
+   "y": 79,
+   "text": "min deque [10]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln0",
+   "x": 720,
+   "y": 79,
+   "text": "length 1",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "w10",
+   "x": 0,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w11",
+   "x": 44,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w12",
+   "x": 88,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w13",
+   "x": 132,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w14",
+   "x": 176,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w15",
+   "x": 220,
+   "y": 118,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx1",
+   "x": 300,
+   "y": 127,
+   "text": "max deque [1]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn1",
+   "x": 500,
+   "y": 127,
+   "text": "min deque [1]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln1",
+   "x": 720,
+   "y": 127,
+   "text": "length 1",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "w20",
+   "x": 0,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w21",
+   "x": 44,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w22",
+   "x": 88,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w23",
+   "x": 132,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w24",
+   "x": 176,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w25",
+   "x": 220,
+   "y": 166,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx2",
+   "x": 300,
+   "y": 175,
+   "text": "max deque [2]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn2",
+   "x": 500,
+   "y": 175,
+   "text": "min deque [1, 2]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln2",
+   "x": 720,
+   "y": 175,
+   "text": "length 2",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "w30",
+   "x": 0,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w31",
+   "x": 44,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w32",
+   "x": 88,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w33",
+   "x": 132,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w34",
+   "x": 176,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w35",
+   "x": 220,
+   "y": 214,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx3",
+   "x": 300,
+   "y": 223,
+   "text": "max deque [4]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn3",
+   "x": 500,
+   "y": 223,
+   "text": "min deque [1, 2, 4]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln3",
+   "x": 720,
+   "y": 223,
+   "text": "length 3",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "w40",
+   "x": 0,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w41",
+   "x": 44,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w42",
+   "x": 88,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w43",
+   "x": 132,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w44",
+   "x": 176,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w45",
+   "x": 220,
+   "y": 262,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx4",
+   "x": 300,
+   "y": 271,
+   "text": "max deque [7]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn4",
+   "x": 500,
+   "y": 271,
+   "text": "min deque [2, 4, 7]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln4",
+   "x": 720,
+   "y": 271,
+   "text": "length 3",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "w50",
+   "x": 0,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "10",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w51",
+   "x": 44,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w52",
+   "x": 88,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w53",
+   "x": 132,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w54",
+   "x": 176,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w55",
+   "x": 220,
+   "y": 310,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "mx5",
+   "x": 300,
+   "y": 319,
+   "text": "max deque [7, 2]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "mn5",
+   "x": 500,
+   "y": 319,
+   "text": "min deque [2, 2]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "ln5",
+   "x": 720,
+   "y": 319,
+   "text": "length 4",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 362,
+   "text": "yellow: the window. The fronts of the deques are its max and min. Answer: 4, the window [2, 4, 7, 2].",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

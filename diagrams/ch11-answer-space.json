@@ -1,0 +1,711 @@
+{
+ "title": "Candidate capacities from 10 to 55: those below 15 need more than 5 days (red), 15 and above work (green); binary search probes 32, 21, 15, 12 and 14 to find the boundary at 15.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Binary search on the answer: capacities from max(W) = 10 to sum(W) = 55",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "c10",
+   "x": 20,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c11",
+   "x": 34,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c12",
+   "x": 48,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c13",
+   "x": 62,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c14",
+   "x": 76,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c15",
+   "x": 90,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c16",
+   "x": 104,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c17",
+   "x": 118,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c18",
+   "x": 132,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c19",
+   "x": 146,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c20",
+   "x": 160,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c21",
+   "x": 174,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c22",
+   "x": 188,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c23",
+   "x": 202,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c24",
+   "x": 216,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c25",
+   "x": 230,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c26",
+   "x": 244,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c27",
+   "x": 258,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c28",
+   "x": 272,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c29",
+   "x": 286,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c30",
+   "x": 300,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c31",
+   "x": 314,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c32",
+   "x": 328,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c33",
+   "x": 342,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c34",
+   "x": 356,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c35",
+   "x": 370,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c36",
+   "x": 384,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c37",
+   "x": 398,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c38",
+   "x": 412,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c39",
+   "x": 426,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c40",
+   "x": 440,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c41",
+   "x": 454,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c42",
+   "x": 468,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c43",
+   "x": 482,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c44",
+   "x": 496,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c45",
+   "x": 510,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c46",
+   "x": 524,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c47",
+   "x": 538,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c48",
+   "x": 552,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c49",
+   "x": 566,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c50",
+   "x": 580,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c51",
+   "x": 594,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c52",
+   "x": 608,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c53",
+   "x": 622,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c54",
+   "x": 636,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "c55",
+   "x": 650,
+   "y": 70,
+   "width": 14,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "b15",
+   "x": 80,
+   "y": 48,
+   "text": "15",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "l10",
+   "x": 16,
+   "y": 106,
+   "text": "10",
+   "fontSize": 12,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "l55",
+   "x": 646,
+   "y": 106,
+   "text": "55",
+   "fontSize": 12,
+   "mono": true
+  },
+  {
+   "type": "arrow",
+   "id": "p0",
+   "x": 335,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "pl0",
+   "x": 342,
+   "y": 142,
+   "text": "probe 1: 32: 2 days \u2713",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "p1",
+   "x": 181,
+   "y": 176,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -66
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "pl1",
+   "x": 188,
+   "y": 168,
+   "text": "probe 2: 21: 3 days \u2713",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "p2",
+   "x": 97,
+   "y": 202,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -92
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "pl2",
+   "x": 104,
+   "y": 194,
+   "text": "probe 3: 15: 5 days \u2713",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "p3",
+   "x": 55,
+   "y": 228,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -118
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "pl3",
+   "x": 62,
+   "y": 220,
+   "text": "probe 4: 12: 6 days \u2717",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "p4",
+   "x": 83,
+   "y": 254,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -144
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "pl4",
+   "x": 90,
+   "y": 246,
+   "text": "probe 5: 14: 6 days \u2717",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 300,
+   "text": "red: too small (more than 5 days)   green: works.  Five checks of O(n) each, not 45.",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

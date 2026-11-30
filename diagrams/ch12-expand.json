@@ -1,0 +1,301 @@
+{
+ "title": "Expanding from the centre between the two b's of xabbay: b matches b, a matches a, then x and y differ, so the longest palindrome around this centre is abba.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Expanding from the even centre between the two b's in \"xabbay\"",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_0",
+   "x": 0,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_1",
+   "x": 50,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_2",
+   "x": 100,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_3",
+   "x": 150,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_4",
+   "x": 200,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_5",
+   "x": 250,
+   "y": 60,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "y",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 340,
+   "y": 70,
+   "text": "s[2] = s[3] = b: expand",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_0",
+   "x": 0,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_1",
+   "x": 50,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_2",
+   "x": 100,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_3",
+   "x": 150,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_4",
+   "x": 200,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_5",
+   "x": 250,
+   "y": 130,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "y",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 340,
+   "y": 140,
+   "text": "s[1] = s[4] = a: expand",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_0",
+   "x": 0,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_1",
+   "x": 50,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_2",
+   "x": 100,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_3",
+   "x": 150,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_4",
+   "x": 200,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_5",
+   "x": 250,
+   "y": 200,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "y",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 340,
+   "y": 210,
+   "text": "s[0] = x, s[5] = y: stop",
+   "fontSize": 15,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 280,
+   "text": "the palindrome is the part strictly between the mismatch: \"abba\", length 4.\nEach expansion step costs O(1); a centre costs at most O(n).",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

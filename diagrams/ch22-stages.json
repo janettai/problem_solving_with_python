@@ -1,0 +1,143 @@
+{
+ "title": "Three stages: plain recursion that is correct but exponential, memoized recursion that stores each answer, and a bottom-up table filled in dependency order.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "From recursion to a table, in three steps",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 0,
+   "y": 50,
+   "width": 260,
+   "height": 130,
+   "backgroundColor": "#ffc9c9",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a0",
+   "x": 14,
+   "y": 62,
+   "text": "1. recursion",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "id": "b0",
+   "x": 14,
+   "y": 96,
+   "text": "fewest(x) calls fewest(x \u2212 c)\nfor every coin c\ncorrect, exponential",
+   "fontSize": 13
+  },
+  {
+   "type": "arrow",
+   "id": "ar0",
+   "x": 262,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 290,
+   "y": 50,
+   "width": 260,
+   "height": 130,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a1",
+   "x": 304,
+   "y": 62,
+   "text": "2. memoization",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "id": "b1",
+   "x": 304,
+   "y": 96,
+   "text": "same recursion, but store each\nanswer the first time;\nlook it up after that",
+   "fontSize": 13
+  },
+  {
+   "type": "arrow",
+   "id": "ar1",
+   "x": 552,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 580,
+   "y": 50,
+   "width": 260,
+   "height": 130,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a2",
+   "x": 594,
+   "y": 62,
+   "text": "3. table (bottom-up)",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 594,
+   "y": 96,
+   "text": "fill fewest[0], fewest[1], \u2026\nin an order where every\ndependency is already done",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 200,
+   "text": "Steps 2 and 3 do the same work, O(number of states \u00d7 work per state). The table avoids Python's\nrecursion limit (memoized recursion on amount 5,000 hit it) and makes space savings visible.",
+   "fontSize": 14
+  }
+ ]
+}

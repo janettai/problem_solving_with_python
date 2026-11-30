@@ -1,0 +1,199 @@
+{
+ "title": "Two bad keys for anagram grouping: the set of letters maps aab and abb to the same key, and the sum of letter codes maps bbb and bac to 294; a key must be equal exactly when the words are anagrams.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: keys that are equal for different things",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "w1",
+   "x": 0,
+   "y": 60,
+   "width": 80,
+   "height": 40,
+   "label": {
+    "text": "aab",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w2",
+   "x": 0,
+   "y": 110,
+   "width": 80,
+   "height": 40,
+   "label": {
+    "text": "abb",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "x1",
+   "x": 82,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "arrow",
+   "id": "x2",
+   "x": 82,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     -15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "k",
+   "x": 144,
+   "y": 82,
+   "width": 150,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "{a, b}",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 310,
+   "y": 92,
+   "text": "set of letters forgets how many: one group, wrong",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "w3",
+   "x": 0,
+   "y": 180,
+   "width": 80,
+   "height": 40,
+   "label": {
+    "text": "bbb",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w4",
+   "x": 0,
+   "y": 230,
+   "width": 80,
+   "height": 40,
+   "label": {
+    "text": "bac",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "x3",
+   "x": 82,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "arrow",
+   "id": "x4",
+   "x": 82,
+   "y": 250,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     -15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "k2",
+   "x": 144,
+   "y": 202,
+   "width": 150,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "sum = 294",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 310,
+   "y": 212,
+   "text": "sum of letter codes: 98+98+98 = 98+97+99",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n3",
+   "x": 0,
+   "y": 290,
+   "text": "A key must be equal exactly when the things are equivalent.\nShrunk failures: [\"abb\", \"aab\"] (set key), [\"bbb\", \"bac\"] (sum key).",
+   "fontSize": 14
+  }
+ ]
+}

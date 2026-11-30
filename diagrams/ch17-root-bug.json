@@ -1,0 +1,310 @@
+{
+ "title": "A tree where the root has only a right child: the longest path, four edges, bends at that child, so measuring only paths through the root gives 3 instead of 4.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: measuring only paths through the root",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "shrunk failing input (level order): [0, none, 0, 0, 0, 0, 0, 0]",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "de01",
+   "x": 136.3846384103808,
+   "y": 101.46924688726656,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     67.23072317923838,
+     47.061506225466864
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de12",
+   "x": 206.98417253088064,
+   "y": 175.18513204730593,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -33.96834506176126,
+     39.62973590538814
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de13",
+   "x": 233.01582746911936,
+   "y": 175.18513204730593,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     33.96834506176126,
+     39.62973590538814
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de24",
+   "x": 150.07722123286334,
+   "y": 247.36486284248917,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -20.154442465726646,
+     35.27027431502163
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de25",
+   "x": 169.92277876713666,
+   "y": 247.36486284248917,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     20.154442465726646,
+     35.27027431502163
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de36",
+   "x": 272.1216140284167,
+   "y": 248.38290060036115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -14.243228056833294,
+     33.234198799277685
+    ]
+   ],
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "de37",
+   "x": 287.8783859715833,
+   "y": 248.38290060036115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     14.243228056833294,
+     33.234198799277685
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "ellipse",
+   "id": "dn0",
+   "x": 100,
+   "y": 70,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn1",
+   "x": 200,
+   "y": 140,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn2",
+   "x": 140,
+   "y": 210,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn3",
+   "x": 260,
+   "y": 210,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn4",
+   "x": 100,
+   "y": 280,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn5",
+   "x": 180,
+   "y": 280,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn6",
+   "x": 230,
+   "y": 280,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "dn7",
+   "x": 290,
+   "y": 280,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 400,
+   "y": 90,
+   "text": "through the root: 0 + 3 = 3",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 400,
+   "y": 120,
+   "text": "true diameter: 4, bending at the root's child",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 400,
+   "y": 170,
+   "text": "Every node can be the bend of the longest path,\nso every node must be considered.",
+   "fontSize": 14
+  }
+ ]
+}

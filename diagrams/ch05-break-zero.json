@@ -1,0 +1,94 @@
+{
+ "title": "With best starting at 0, an all-negative list like [-3, -1, -2] returns 0, the sum of an empty subarray, instead of -1; the shrunk failing input is [-1].",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: starting best at 0",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "A = [\u22123, \u22121, \u22122]: every subarray sum is negative",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 0,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 56,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "-1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 112,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b1",
+   "x": 200,
+   "y": 72,
+   "text": "correct: best starts at A[0] = \u22123 \u2192 answer \u22121",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 200,
+   "y": 100,
+   "text": "buggy:   best starts at 0, nothing beats it \u2192 0",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "b3",
+   "x": 0,
+   "y": 140,
+   "text": "0 is the sum of the empty subarray, which the problem doesn't allow.\nShrunk failing input: [\u22121].",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

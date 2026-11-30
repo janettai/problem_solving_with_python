@@ -1,0 +1,343 @@
+{
+ "title": "A list 0 to 7 whose last node points back to node 3: slow and fast pointers meet at node 5 after five steps; restarting one pointer at the head and stepping both by one makes them meet at node 3, where the cycle starts.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Floyd's cycle detection: slow moves 1, fast moves 2",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "nodes 0..7, and node 7 points back to node 3",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 8,
+   "y": 160,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 108,
+   "y": 160,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 208,
+   "y": 160,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 328.0,
+   "y": 160.0,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 404.0081306187558,
+   "y": 55.3837832075331,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 526.9918693812442,
+   "y": 95.34362224782795,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n6",
+   "x": 526.9918693812442,
+   "y": 224.65637775217203,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n7",
+   "x": 404.0081306187558,
+   "y": 264.6162167924669,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "e0",
+   "x": 58.0,
+   "y": 180.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     44.0,
+     0.0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e1",
+   "x": 158.0,
+   "y": 180.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     44.0,
+     0.0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e2",
+   "x": 258.0,
+   "y": 180.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     64.0,
+     0.0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e3",
+   "x": 366.45798706418924,
+   "y": 157.34752415750148,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     43.09215649037729,
+     -59.31126510746984
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e4",
+   "x": 452.6377130750201,
+   "y": 84.03625905003163,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     69.72457384995984,
+     22.6548873552978
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e5",
+   "x": 548.9918693812442,
+   "y": 143.34362224782797,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0,
+     73.31275550434407
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "e6",
+   "x": 522.3622869249799,
+   "y": 253.30885359467055,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -69.72457384995984,
+     22.654887355297806
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "arrow",
+   "id": "back",
+   "x": 409.55014355456655,
+   "y": 261.9637409499684,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -43.09215649037729,
+     -59.31126510746984
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 620,
+   "y": 60,
+   "text": "steps: (slow, fast)\n1: (1, 2)\n2: (2, 4)\n3: (3, 6)\n4: (4, 3)\n5: (5, 5)  meet at 5",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 620,
+   "y": 210,
+   "text": "then: one pointer from the head,\none from the meeting point, both\nstep 1: they meet at 3, the start\nof the cycle (green)",
+   "fontSize": 14
+  }
+ ]
+}

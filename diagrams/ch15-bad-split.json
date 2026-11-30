@@ -1,0 +1,155 @@
+{
+ "title": "With halves A[0..m] and A[m+1..] for m = n div 2, the list [0, 0] splits into itself and an empty list, so the recursion never shrinks and ends in RecursionError.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: a split that doesn't shrink",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "halves A[0..m] and A[m+1..], with m = n div 2; input [0, 0]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b00",
+   "x": 0,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b01",
+   "x": 44,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t0",
+   "x": 110,
+   "y": 80,
+   "text": "m = 1: left half A[0..1] is the whole list again; right half is empty",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "b10",
+   "x": 30,
+   "y": 126,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b11",
+   "x": 74,
+   "y": 126,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t1",
+   "x": 140,
+   "y": 136,
+   "text": "m = 1: left half A[0..1] is the whole list again; right half is empty",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "b20",
+   "x": 60,
+   "y": 182,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b21",
+   "x": 104,
+   "y": 182,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 170,
+   "y": 192,
+   "text": "m = 1: left half A[0..1] is the whole list again; right half is empty",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "d",
+   "x": 100,
+   "y": 240,
+   "text": "\u22ee  until RecursionError",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 280,
+   "text": "Every recursive call must be on a strictly smaller input, or it never reaches the base case.\nThe stress tester (with a low recursion limit) shrinks the failure to [0, 0]: the smallest list that splits.",
+   "fontSize": 14
+  }
+ ]
+}

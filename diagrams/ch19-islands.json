@@ -1,0 +1,396 @@
+{
+ "title": "A 5 by 5 grid of land and water with each island coloured and numbered; a search started at each unvisited land cell marks one whole island, and the number of searches is the number of islands.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Counting islands: each search from an unvisited land cell finds one island",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "i00",
+   "x": 0,
+   "y": 50,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i01",
+   "x": 50,
+   "y": 50,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i02",
+   "x": 100,
+   "y": 50,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i03",
+   "x": 150,
+   "y": 50,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i04",
+   "x": 200,
+   "y": 50,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i10",
+   "x": 0,
+   "y": 100,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i11",
+   "x": 50,
+   "y": 100,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i12",
+   "x": 100,
+   "y": 100,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i13",
+   "x": 150,
+   "y": 100,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i14",
+   "x": 200,
+   "y": 100,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i20",
+   "x": 0,
+   "y": 150,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i21",
+   "x": 50,
+   "y": 150,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i22",
+   "x": 100,
+   "y": 150,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i23",
+   "x": 150,
+   "y": 150,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i24",
+   "x": 200,
+   "y": 150,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i30",
+   "x": 0,
+   "y": 200,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i31",
+   "x": 50,
+   "y": 200,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i32",
+   "x": 100,
+   "y": 200,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i33",
+   "x": 150,
+   "y": 200,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i34",
+   "x": 200,
+   "y": 200,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffd8a8",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i40",
+   "x": 0,
+   "y": 250,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#d0bfff",
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i41",
+   "x": 50,
+   "y": 250,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#d0bfff",
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i42",
+   "x": 100,
+   "y": 250,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i43",
+   "x": 150,
+   "y": 250,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffd8a8",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i44",
+   "x": 200,
+   "y": 250,
+   "width": 50,
+   "height": 50,
+   "backgroundColor": "#ffd8a8",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 290,
+   "y": 60,
+   "text": "5 islands (land cells joined up/down/left/right).\nScan every cell; at each land cell not yet\nvisited, count one island and flood it\n(BFS or DFS) to mark all of its cells.\nEvery cell is visited once: O(rows \u00d7 columns).",
+   "fontSize": 14
+  }
+ ]
+}

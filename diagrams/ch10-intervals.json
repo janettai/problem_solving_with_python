@@ -1,0 +1,472 @@
+{
+ "title": "Five intervals drawn on a timeline as given, then sorted by start, where overlapping intervals become adjacent; merging gives 1\u20136, 8\u201312 and 15\u201318.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Merging intervals: sort by start, and overlaps become neighbours",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "h1",
+   "x": 0,
+   "y": 40,
+   "text": "as given",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 28,
+   "y": 60,
+   "width": 56,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "1\u20133",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 224,
+   "y": 92,
+   "width": 56,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8\u201310",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 56,
+   "y": 124,
+   "width": 112,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "2\u20136",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 420,
+   "y": 156,
+   "width": 84,
+   "height": 24,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "15\u201318",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a4",
+   "x": 252,
+   "y": 188,
+   "width": 84,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "9\u201312",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "Aax",
+   "x": 0,
+   "y": 224,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     532,
+     0
+    ]
+   ],
+   "strokeColor": "#757575",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "At0",
+   "x": -4,
+   "y": 230,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At2",
+   "x": 52,
+   "y": 230,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At4",
+   "x": 108,
+   "y": 230,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At6",
+   "x": 164,
+   "y": 230,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At8",
+   "x": 220,
+   "y": 230,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At10",
+   "x": 276,
+   "y": 230,
+   "text": "10",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At12",
+   "x": 332,
+   "y": 230,
+   "text": "12",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At14",
+   "x": 388,
+   "y": 230,
+   "text": "14",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At16",
+   "x": 444,
+   "y": 230,
+   "text": "16",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "At18",
+   "x": 500,
+   "y": 230,
+   "text": "18",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "h2",
+   "x": 600,
+   "y": 40,
+   "text": "sorted by start",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 628,
+   "y": 60,
+   "width": 56,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "1\u20133",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 656,
+   "y": 92,
+   "width": 112,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "2\u20136",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 824,
+   "y": 124,
+   "width": 56,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8\u201310",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 852,
+   "y": 156,
+   "width": 84,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "9\u201312",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b4",
+   "x": 1020,
+   "y": 188,
+   "width": 84,
+   "height": 24,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "15\u201318",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "Bax",
+   "x": 600,
+   "y": 224,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     532,
+     0
+    ]
+   ],
+   "strokeColor": "#757575",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "Bt0",
+   "x": 596,
+   "y": 230,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt2",
+   "x": 652,
+   "y": 230,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt4",
+   "x": 708,
+   "y": 230,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt6",
+   "x": 764,
+   "y": 230,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt8",
+   "x": 820,
+   "y": 230,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt10",
+   "x": 876,
+   "y": 230,
+   "text": "10",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt12",
+   "x": 932,
+   "y": 230,
+   "text": "12",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt14",
+   "x": 988,
+   "y": 230,
+   "text": "14",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt16",
+   "x": 1044,
+   "y": 230,
+   "text": "16",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Bt18",
+   "x": 1100,
+   "y": 230,
+   "text": "18",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "h3",
+   "x": 600,
+   "y": 270,
+   "text": "merged",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 628,
+   "y": 290,
+   "width": 140,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "1\u20136",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 824,
+   "y": 322,
+   "width": 112,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8\u201312",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 1020,
+   "y": 354,
+   "width": 84,
+   "height": 24,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "15\u201318",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 270,
+   "text": "After sorting, an interval can only overlap the group\nimmediately before it. One scan with a \"current\"\ninterval is enough.",
+   "fontSize": 14
+  }
+ ]
+}

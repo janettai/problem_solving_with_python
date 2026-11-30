@@ -1,0 +1,79 @@
+{
+ "title": "With temperatures [3, 3], popping when the top is less than or equal to today wrongly reports that day 0 waited one day for a warmer day; the correct comparison is strictly less than.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: popping on \u2264 instead of <",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "temperatures [3, 3]: neither day ever sees a warmer one",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 56,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c",
+   "x": 140,
+   "y": 62,
+   "text": "correct (pop while top < today): [0, 0]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "d",
+   "x": 140,
+   "y": 88,
+   "text": "buggy   (pop while top \u2264 today): [1, 0]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 140,
+   "text": "An equal temperature isn't warmer. \"Next greater\" pops on <; \"next greater or equal\" pops on \u2264.\nThe comparison decides which question the stack answers.",
+   "fontSize": 14
+  }
+ ]
+}

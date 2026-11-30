@@ -1,0 +1,424 @@
+{
+ "title": "For the set 1 to 6, counting up from every element costs 21 lookups, a triangle that grows as n squared; counting only from run starts costs 6, one per element.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Counting up from every element vs only from run starts",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "the set {1, 2, 3, 4, 5, 6}",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "x0",
+   "x": 0,
+   "y": 76,
+   "text": "from 1",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a00",
+   "x": 80,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a01",
+   "x": 110,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a02",
+   "x": 140,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a03",
+   "x": 170,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a04",
+   "x": 200,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a05",
+   "x": 230,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x1",
+   "x": 0,
+   "y": 110,
+   "text": "from 2",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a11",
+   "x": 110,
+   "y": 104,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a12",
+   "x": 140,
+   "y": 104,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a13",
+   "x": 170,
+   "y": 104,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a14",
+   "x": 200,
+   "y": 104,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a15",
+   "x": 230,
+   "y": 104,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x2",
+   "x": 0,
+   "y": 144,
+   "text": "from 3",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a22",
+   "x": 140,
+   "y": 138,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a23",
+   "x": 170,
+   "y": 138,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a24",
+   "x": 200,
+   "y": 138,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a25",
+   "x": 230,
+   "y": 138,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x3",
+   "x": 0,
+   "y": 178,
+   "text": "from 4",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a33",
+   "x": 170,
+   "y": 172,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a34",
+   "x": 200,
+   "y": 172,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a35",
+   "x": 230,
+   "y": 172,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x4",
+   "x": 0,
+   "y": 212,
+   "text": "from 5",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a44",
+   "x": 200,
+   "y": 206,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a45",
+   "x": 230,
+   "y": 206,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "x5",
+   "x": 0,
+   "y": 246,
+   "text": "from 6",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a55",
+   "x": 230,
+   "y": 240,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 0,
+   "y": 290,
+   "text": "every element: 6 + 5 + \u2026 + 1 = 21 lookups\nn(n+1)/2 \u2192 O(n\u00b2)",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 420,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 450,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 480,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 510,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b4",
+   "x": 540,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b5",
+   "x": 570,
+   "y": 70,
+   "width": 28,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "y",
+   "x": 340,
+   "y": 76,
+   "text": "from 1",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "z1",
+   "x": 340,
+   "y": 110,
+   "text": "from 2: skip (it has a predecessor)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "z2",
+   "x": 340,
+   "y": 144,
+   "text": "from 3: skip (it has a predecessor)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "z3",
+   "x": 340,
+   "y": 178,
+   "text": "from 4: skip (it has a predecessor)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "z4",
+   "x": 340,
+   "y": 212,
+   "text": "from 5: skip (it has a predecessor)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "z5",
+   "x": 340,
+   "y": 246,
+   "text": "from 6: skip (it has a predecessor)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 340,
+   "y": 290,
+   "text": "starts only: 6 lookups, each element\nvisited once by its run \u2192 O(n)",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

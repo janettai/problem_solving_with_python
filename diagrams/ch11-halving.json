@@ -1,0 +1,971 @@
+{
+ "title": "Binary search for the first position holding a value of at least 7 in [1, 3, 3, 5, 7, 7, 7, 9, 12]: the range [lo, hi] halves from 9 positions to 4, 1, then a single position, 4.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Binary search: first position with A[i] \u2265 7",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "the answer is always inside [lo, hi]; each step halves it",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_0",
+   "x": 0,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i0",
+   "x": 18.0,
+   "y": 124,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_1",
+   "x": 46,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i1",
+   "x": 64.0,
+   "y": 124,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_2",
+   "x": 92,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i2",
+   "x": 110.0,
+   "y": 124,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_3",
+   "x": 138,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i3",
+   "x": 156.0,
+   "y": 124,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_4",
+   "x": 184,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i4",
+   "x": 202.0,
+   "y": 124,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_5",
+   "x": 230,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i5",
+   "x": 248.0,
+   "y": 124,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_6",
+   "x": 276,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i6",
+   "x": 294.0,
+   "y": 124,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_7",
+   "x": 322,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "9",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i7",
+   "x": 340.0,
+   "y": 124,
+   "text": "7",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0_8",
+   "x": 368,
+   "y": 80,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "12",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f0_i8",
+   "x": 386.0,
+   "y": 124,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "lh0",
+   "x": 0,
+   "y": 62,
+   "text": "lo = 0, hi = 9, mid = 4",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 440,
+   "y": 90,
+   "text": "A[4] = 7 \u2265 7: answer is 4 or earlier \u2192 hi = 4",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_0",
+   "x": 0,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i0",
+   "x": 18.0,
+   "y": 204,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_1",
+   "x": 46,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i1",
+   "x": 64.0,
+   "y": 204,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_2",
+   "x": 92,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i2",
+   "x": 110.0,
+   "y": 204,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_3",
+   "x": 138,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i3",
+   "x": 156.0,
+   "y": 204,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_4",
+   "x": 184,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i4",
+   "x": 202.0,
+   "y": 204,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_5",
+   "x": 230,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i5",
+   "x": 248.0,
+   "y": 204,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_6",
+   "x": 276,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i6",
+   "x": 294.0,
+   "y": 204,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_7",
+   "x": 322,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "9",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i7",
+   "x": 340.0,
+   "y": 204,
+   "text": "7",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1_8",
+   "x": 368,
+   "y": 160,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "12",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f1_i8",
+   "x": 386.0,
+   "y": 204,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "lh1",
+   "x": 0,
+   "y": 142,
+   "text": "lo = 0, hi = 4, mid = 2",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 440,
+   "y": 170,
+   "text": "A[2] = 3 < 7: answer is after 2 \u2192 lo = 3",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_0",
+   "x": 0,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i0",
+   "x": 18.0,
+   "y": 284,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_1",
+   "x": 46,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i1",
+   "x": 64.0,
+   "y": 284,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_2",
+   "x": 92,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i2",
+   "x": 110.0,
+   "y": 284,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_3",
+   "x": 138,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i3",
+   "x": 156.0,
+   "y": 284,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_4",
+   "x": 184,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i4",
+   "x": 202.0,
+   "y": 284,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_5",
+   "x": 230,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i5",
+   "x": 248.0,
+   "y": 284,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_6",
+   "x": 276,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i6",
+   "x": 294.0,
+   "y": 284,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_7",
+   "x": 322,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "9",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i7",
+   "x": 340.0,
+   "y": 284,
+   "text": "7",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2_8",
+   "x": 368,
+   "y": 240,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "12",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f2_i8",
+   "x": 386.0,
+   "y": 284,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "lh2",
+   "x": 0,
+   "y": 222,
+   "text": "lo = 3, hi = 4, mid = 3",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 440,
+   "y": 250,
+   "text": "A[3] = 5 < 7: answer is after 3 \u2192 lo = 4",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_0",
+   "x": 0,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i0",
+   "x": 18.0,
+   "y": 364,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_1",
+   "x": 46,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i1",
+   "x": 64.0,
+   "y": 364,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_2",
+   "x": 92,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i2",
+   "x": 110.0,
+   "y": 364,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_3",
+   "x": 138,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i3",
+   "x": 156.0,
+   "y": 364,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_4",
+   "x": 184,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i4",
+   "x": 202.0,
+   "y": 364,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_5",
+   "x": 230,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i5",
+   "x": 248.0,
+   "y": 364,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_6",
+   "x": 276,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i6",
+   "x": 294.0,
+   "y": 364,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_7",
+   "x": 322,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "9",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i7",
+   "x": 340.0,
+   "y": 364,
+   "text": "7",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f3_8",
+   "x": 368,
+   "y": 320,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "12",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "f3_i8",
+   "x": 386.0,
+   "y": 364,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "lh3",
+   "x": 0,
+   "y": 302,
+   "text": "lo = 4, hi = 4",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "m3",
+   "x": 440,
+   "y": 330,
+   "text": "lo = hi = 4: the first 7 is at position 4",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 394,
+   "text": "gray: ruled out. hi = n (here 9) means \"no element is \u2265 x\".",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

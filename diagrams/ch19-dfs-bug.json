@@ -1,0 +1,348 @@
+{
+ "title": "On a 5 by 2 grid without walls, BFS distances reach the far corner at 5, while the path depth-first search happens to find first has 7 steps, because DFS order does not respect distance.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: DFS finds a path, not the shortest one",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "5 \u00d7 2 grid, no walls, from top-left to bottom-right",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b00",
+   "x": 0,
+   "y": 70,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#d0ebff",
+   "roughness": 0,
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b01",
+   "x": 54,
+   "y": 70,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b10",
+   "x": 0,
+   "y": 124,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b11",
+   "x": 54,
+   "y": 124,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#74c0fc",
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b20",
+   "x": 0,
+   "y": 178,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#74c0fc",
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b21",
+   "x": 54,
+   "y": 178,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b30",
+   "x": 0,
+   "y": 232,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b31",
+   "x": 54,
+   "y": 232,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#8ce99a",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b40",
+   "x": 0,
+   "y": 286,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#8ce99a",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b41",
+   "x": 54,
+   "y": 286,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "bl",
+   "x": 0,
+   "y": 350,
+   "text": "BFS: 5",
+   "fontSize": 15,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d00",
+   "x": 200,
+   "y": 70,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d01",
+   "x": 254,
+   "y": 70,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d10",
+   "x": 200,
+   "y": 124,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d11",
+   "x": 254,
+   "y": 124,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d20",
+   "x": 200,
+   "y": 178,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d21",
+   "x": 254,
+   "y": 178,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d30",
+   "x": 200,
+   "y": 232,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d31",
+   "x": 254,
+   "y": 232,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d40",
+   "x": 200,
+   "y": 286,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "d41",
+   "x": 254,
+   "y": 286,
+   "width": 54,
+   "height": 54,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "dl",
+   "x": 200,
+   "y": 350,
+   "text": "DFS: 7",
+   "fontSize": 15,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 360,
+   "y": 90,
+   "text": "DFS follows one direction as far as it can,\nand the first path it finds to the target\nis whatever that order produced.\nOnly BFS (or Dijkstra, with weights)\nguarantees the first arrival is shortest.",
+   "fontSize": 14
+  }
+ ]
+}

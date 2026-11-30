@@ -1,0 +1,15 @@
+[book]
+title = "Problem Solving from First Principles in Python"
+authors = ["Course authors"]
+description = "How to solve problems you haven't seen before: a method, the patterns behind array, string, tree and graph problems, and how to test your own solutions"
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "ayu"
+no-section-label = true

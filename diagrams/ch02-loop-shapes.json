@@ -1,0 +1,1095 @@
+{
+ "title": "Four shapes of loop and their costs: one loop is O(n), a loop inside a loop is O(n squared), repeated halving is O(log n), and a loop with a halving inside is O(n log n).",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "The shape of the loops gives the cost",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "h1",
+   "x": 0,
+   "y": 50,
+   "text": "one loop over n",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 22,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 44,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 66,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a4",
+   "x": 88,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a5",
+   "x": 110,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a6",
+   "x": 132,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "a7",
+   "x": 154,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "c1",
+   "x": 0,
+   "y": 112,
+   "text": "n steps \u2192 O(n)",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "h2",
+   "x": 250,
+   "y": 50,
+   "text": "a loop inside a loop",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "b00",
+   "x": 250,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b01",
+   "x": 272,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b02",
+   "x": 294,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b03",
+   "x": 316,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b04",
+   "x": 338,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b05",
+   "x": 360,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b06",
+   "x": 382,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b07",
+   "x": 404,
+   "y": 80,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b10",
+   "x": 250,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b11",
+   "x": 272,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b12",
+   "x": 294,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b13",
+   "x": 316,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b14",
+   "x": 338,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b15",
+   "x": 360,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b16",
+   "x": 382,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b17",
+   "x": 404,
+   "y": 102,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b20",
+   "x": 250,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b21",
+   "x": 272,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b22",
+   "x": 294,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b23",
+   "x": 316,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b24",
+   "x": 338,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b25",
+   "x": 360,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b26",
+   "x": 382,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b27",
+   "x": 404,
+   "y": 124,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b30",
+   "x": 250,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b31",
+   "x": 272,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b32",
+   "x": 294,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b33",
+   "x": 316,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b34",
+   "x": 338,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b35",
+   "x": 360,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b36",
+   "x": 382,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b37",
+   "x": 404,
+   "y": 146,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b40",
+   "x": 250,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b41",
+   "x": 272,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b42",
+   "x": 294,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b43",
+   "x": 316,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b44",
+   "x": 338,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b45",
+   "x": 360,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b46",
+   "x": 382,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b47",
+   "x": 404,
+   "y": 168,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b50",
+   "x": 250,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b51",
+   "x": 272,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b52",
+   "x": 294,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b53",
+   "x": 316,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b54",
+   "x": 338,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b55",
+   "x": 360,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b56",
+   "x": 382,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b57",
+   "x": 404,
+   "y": 190,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b60",
+   "x": 250,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b61",
+   "x": 272,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b62",
+   "x": 294,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b63",
+   "x": 316,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b64",
+   "x": 338,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b65",
+   "x": 360,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b66",
+   "x": 382,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b67",
+   "x": 404,
+   "y": 212,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b70",
+   "x": 250,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b71",
+   "x": 272,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b72",
+   "x": 294,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b73",
+   "x": 316,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b74",
+   "x": 338,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b75",
+   "x": 360,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b76",
+   "x": 382,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b77",
+   "x": 404,
+   "y": 234,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "c2",
+   "x": 250,
+   "y": 264,
+   "text": "n \u00d7 n / 2 steps \u2192 O(n\u00b2)",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "h3",
+   "x": 510,
+   "y": 50,
+   "text": "halve until one is left",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "h0",
+   "x": 510,
+   "y": 80,
+   "width": 176,
+   "height": 22,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 510,
+   "y": 110,
+   "width": 88,
+   "height": 22,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 510,
+   "y": 140,
+   "width": 44,
+   "height": 22,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "h3",
+   "x": 510,
+   "y": 170,
+   "width": 22,
+   "height": 22,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "h4",
+   "x": 510,
+   "y": 200,
+   "width": 11,
+   "height": 22,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "c3",
+   "x": 510,
+   "y": 240,
+   "text": "log\u2082 n steps \u2192 O(log n)\n(a million halves to 1\nin 19 steps)",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "h4",
+   "x": 760,
+   "y": 50,
+   "text": "a loop, and a halving\ninside each step",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "d00",
+   "x": 760,
+   "y": 100,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d01",
+   "x": 828,
+   "y": 100,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d02",
+   "x": 864,
+   "y": 100,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d03",
+   "x": 884,
+   "y": 100,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d10",
+   "x": 760,
+   "y": 128,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d11",
+   "x": 828,
+   "y": 128,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d12",
+   "x": 864,
+   "y": 128,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d13",
+   "x": 884,
+   "y": 128,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d20",
+   "x": 760,
+   "y": 156,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d21",
+   "x": 828,
+   "y": 156,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d22",
+   "x": 864,
+   "y": 156,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d23",
+   "x": 884,
+   "y": 156,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d30",
+   "x": 760,
+   "y": 184,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d31",
+   "x": 828,
+   "y": 184,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d32",
+   "x": 864,
+   "y": 184,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d33",
+   "x": 884,
+   "y": 184,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d40",
+   "x": 760,
+   "y": 212,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d41",
+   "x": 828,
+   "y": 212,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d42",
+   "x": 864,
+   "y": 212,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d43",
+   "x": 884,
+   "y": 212,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d50",
+   "x": 760,
+   "y": 240,
+   "width": 64,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d51",
+   "x": 828,
+   "y": 240,
+   "width": 32,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d52",
+   "x": 864,
+   "y": 240,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d53",
+   "x": 884,
+   "y": 240,
+   "width": 8,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "c4",
+   "x": 760,
+   "y": 280,
+   "text": "n \u00d7 log n \u2192 O(n log n)\n(sorting costs this)",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  }
+ ]
+}

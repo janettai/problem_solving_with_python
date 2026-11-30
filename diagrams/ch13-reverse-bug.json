@@ -1,0 +1,127 @@
+{
+ "title": "If the current node's next reference is overwritten before it is saved, the rest of the list becomes unreachable; on the two-node list the result is a single node.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: turning the arrow before saving where it pointed",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "list 0 \u2192 0; shrunk failing input",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0v",
+   "x": 0,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b0n",
+   "x": 44,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "b1v",
+   "x": 160,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1n",
+   "x": 204,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "arrow",
+   "id": "x",
+   "x": 56,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     102,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "xl",
+   "x": 60,
+   "y": 70,
+   "text": "overwritten",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n0",
+   "x": 0,
+   "y": 126,
+   "text": "cur",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 300,
+   "y": 70,
+   "text": "cur.next \u2190 prev (none) runs first,\nso \"cur \u2190 cur.next\" moves to none:\nthe second node is lost. Result: [0]",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "f",
+   "x": 0,
+   "y": 180,
+   "text": "Fix: nxt \u2190 cur.next first; then cur.next \u2190 prev; prev \u2190 cur; cur \u2190 nxt.",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

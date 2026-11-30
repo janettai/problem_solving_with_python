@@ -1,0 +1,463 @@
+{
+ "title": "Shrinking a failing input for the second-largest bug: deleting one element at a time while the disagreement persists turns [-2, 7, -3, -4, 5, 7, 7] into [7, 7], where the brute force says none and the buggy version says 7.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Shrinking: delete elements while the bug still shows",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "second largest distinct value; buggy version vs brute force",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_0",
+   "x": 0,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_1",
+   "x": 44,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_2",
+   "x": 88,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_3",
+   "x": 132,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_4",
+   "x": 176,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_5",
+   "x": 220,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0_6",
+   "x": 264,
+   "y": 70,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d0",
+   "x": 330,
+   "y": 80,
+   "text": "found on try 4: brute says 5, buggy says 7",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_0",
+   "x": 0,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_1",
+   "x": 44,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_2",
+   "x": 88,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_3",
+   "x": 132,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_4",
+   "x": 176,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1_5",
+   "x": 220,
+   "y": 124,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d1",
+   "x": 330,
+   "y": 134,
+   "text": "delete -2: still fails",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r2_0",
+   "x": 0,
+   "y": 178,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2_1",
+   "x": 44,
+   "y": 178,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2_2",
+   "x": 88,
+   "y": 178,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2_3",
+   "x": 132,
+   "y": 178,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2_4",
+   "x": 176,
+   "y": 178,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d2",
+   "x": 330,
+   "y": 188,
+   "text": "delete 7: still fails",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r3_0",
+   "x": 0,
+   "y": 232,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3_1",
+   "x": 44,
+   "y": 232,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3_2",
+   "x": 88,
+   "y": 232,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3_3",
+   "x": 132,
+   "y": 232,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d3",
+   "x": 330,
+   "y": 242,
+   "text": "delete -3: still fails",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r4_0",
+   "x": 0,
+   "y": 286,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r4_1",
+   "x": 44,
+   "y": 286,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r4_2",
+   "x": 88,
+   "y": 286,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d4",
+   "x": 330,
+   "y": 296,
+   "text": "delete -4: still fails",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r5_0",
+   "x": 0,
+   "y": 340,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r5_1",
+   "x": 44,
+   "y": 340,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "d5",
+   "x": 330,
+   "y": 350,
+   "text": "delete 5: still fails",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "e",
+   "x": 0,
+   "y": 398,
+   "text": "[7, 7]: brute says none (only one distinct value), buggy says 7.\nDeleting either 7 makes the bug disappear, so this is as small as it gets.",
+   "fontSize": 15,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

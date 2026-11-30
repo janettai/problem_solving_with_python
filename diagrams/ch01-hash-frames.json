@@ -1,0 +1,717 @@
+{
+ "title": "Frames of the one-pass algorithm on [8, 3, 11, 5, 7, 2] with target 10: at each index it computes the partner it needs, checks the seen set, and stores the number; at index 4, 7 needs 3, which was seen at index 1.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "One pass with a memory: for each number, ask \"have I seen the partner?\"",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 34,
+   "text": "target 10",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "j0",
+   "x": 0,
+   "y": 92,
+   "text": "j = 0",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c00",
+   "x": 80,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roughness": 1,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c01",
+   "x": 124,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c02",
+   "x": 168,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "11",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c03",
+   "x": 212,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c04",
+   "x": 256,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c05",
+   "x": 300,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "q0",
+   "x": 360,
+   "y": 82,
+   "text": "need 10 \u2212 8 = 2",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "a0",
+   "x": 360,
+   "y": 104,
+   "text": "in seen? no \u2192 remember 8",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 620,
+   "y": 80,
+   "width": 300,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "seen = {}",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "j1",
+   "x": 0,
+   "y": 184,
+   "text": "j = 1",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c10",
+   "x": 80,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c11",
+   "x": 124,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roughness": 1,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c12",
+   "x": 168,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "11",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c13",
+   "x": 212,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c14",
+   "x": 256,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c15",
+   "x": 300,
+   "y": 172,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "q1",
+   "x": 360,
+   "y": 174,
+   "text": "need 10 \u2212 3 = 7",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "a1",
+   "x": 360,
+   "y": 196,
+   "text": "in seen? no \u2192 remember 3",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 620,
+   "y": 172,
+   "width": 300,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "seen = {8\u21920}",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "j2",
+   "x": 0,
+   "y": 276,
+   "text": "j = 2",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c20",
+   "x": 80,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c21",
+   "x": 124,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c22",
+   "x": 168,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roughness": 1,
+   "label": {
+    "text": "11",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c23",
+   "x": 212,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c24",
+   "x": 256,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c25",
+   "x": 300,
+   "y": 264,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "q2",
+   "x": 360,
+   "y": 266,
+   "text": "need 10 \u2212 11 = -1",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "a2",
+   "x": 360,
+   "y": 288,
+   "text": "in seen? no \u2192 remember 11",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 620,
+   "y": 264,
+   "width": 300,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "seen = {8\u21920, 3\u21921}",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "j3",
+   "x": 0,
+   "y": 368,
+   "text": "j = 3",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c30",
+   "x": 80,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c31",
+   "x": 124,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c32",
+   "x": 168,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "11",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c33",
+   "x": 212,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roughness": 1,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c34",
+   "x": 256,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c35",
+   "x": 300,
+   "y": 356,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "q3",
+   "x": 360,
+   "y": 358,
+   "text": "need 10 \u2212 5 = 5",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "a3",
+   "x": 360,
+   "y": 380,
+   "text": "in seen? no \u2192 remember 5",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 620,
+   "y": 356,
+   "width": 300,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "seen = {8\u21920, 3\u21921, 11\u21922}",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "j4",
+   "x": 0,
+   "y": 460,
+   "text": "j = 4",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c40",
+   "x": 80,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c41",
+   "x": 124,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 1,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c42",
+   "x": 168,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "11",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c43",
+   "x": 212,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c44",
+   "x": 256,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 1,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c45",
+   "x": 300,
+   "y": 448,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "opacity": 50,
+   "roughness": 0,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "q4",
+   "x": 360,
+   "y": 450,
+   "text": "need 10 \u2212 7 = 3",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "a4",
+   "x": 360,
+   "y": 472,
+   "text": "in seen? yes \u2192 answer (1, 4)",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 620,
+   "y": 448,
+   "width": 300,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "seen = {8\u21920, 3\u21921, 11\u21922, 5\u21923}",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 544,
+   "text": "seen maps each number to its index.   blue: already scanned   yellow: current   faded: not yet read",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

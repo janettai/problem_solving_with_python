@@ -1,0 +1,325 @@
+{
+ "title": "A graph with vertices A to E drawn with edges, the same graph as an adjacency list, and a grid whose open cells are vertices connected to their open neighbours.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A graph: things (vertices) and connections (edges)",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "ge01",
+   "x": 99.40285000290663,
+   "y": 85.14928749927334,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     81.19429999418672,
+     -20.29857499854668
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ge02",
+   "x": 96.64100588675687,
+   "y": 101.09400392450459,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     86.71798822648626,
+     57.81199215099084
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ge13",
+   "x": 218.46153846153845,
+   "y": 67.6923076923077,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     83.07692307692308,
+     34.61538461538462
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ge23",
+   "x": 217.88854381999832,
+   "y": 161.05572809000085,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     84.22291236000336,
+     -42.11145618000168
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ge34",
+   "x": 337.8885438199983,
+   "y": 101.05572809000084,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     64.22291236000336,
+     -32.11145618000168
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "ellipse",
+   "id": "gn0",
+   "x": 60,
+   "y": 70,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "A",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "gn1",
+   "x": 180,
+   "y": 40,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "B",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "gn2",
+   "x": 180,
+   "y": 150,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "C",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "gn3",
+   "x": 300,
+   "y": 90,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "D",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "gn4",
+   "x": 400,
+   "y": 40,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "E",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "al",
+   "x": 470,
+   "y": 60,
+   "text": "adjacency list (a map):\nA: [B, C]\nB: [A, D]\nC: [A, D]\nD: [B, C, E]\nE: [D]",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "gl",
+   "x": 0,
+   "y": 230,
+   "text": "A grid is a graph too, without building anything:",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "gr0",
+   "x": 0,
+   "y": 260,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr1",
+   "x": 44,
+   "y": 260,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr2",
+   "x": 88,
+   "y": 260,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "#",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr3",
+   "x": 132,
+   "y": 260,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr20",
+   "x": 0,
+   "y": 300,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr21",
+   "x": 44,
+   "y": 300,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "#",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr22",
+   "x": 88,
+   "y": 300,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "gr23",
+   "x": 132,
+   "y": 300,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": ".",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "gn",
+   "x": 210,
+   "y": 270,
+   "text": "each open cell is a vertex; its neighbours are the\nopen cells up, down, left and right that are inside the grid",
+   "fontSize": 14
+  }
+ ]
+}

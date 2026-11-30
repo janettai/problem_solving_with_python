@@ -1,0 +1,890 @@
+{
+ "title": "Frame by frame, Kadane's algorithm on [2, -3, 4, -1, 2, -5, 3]: the current run and its sum cur, and the best run so far; it restarts at 4 because the previous cur was -1, and finishes with best 5 for the run [4, -1, 2].",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Kadane's scan on [2, \u22123, 4, \u22121, 2, \u22125, 3]",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "yellow: current run (cur)    green outline: best run so far (best)",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "i0",
+   "x": 0,
+   "y": 82,
+   "text": "x =  2",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c00",
+   "x": 90,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c01",
+   "x": 138,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c02",
+   "x": 186,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c03",
+   "x": 234,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c04",
+   "x": 282,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c05",
+   "x": 330,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c06",
+   "x": 378,
+   "y": 70,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v0",
+   "x": 450,
+   "y": 80,
+   "text": "cur =  2   best = 2",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i1",
+   "x": 0,
+   "y": 136,
+   "text": "x = -3",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c10",
+   "x": 90,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c11",
+   "x": 138,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c12",
+   "x": 186,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c13",
+   "x": 234,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c14",
+   "x": 282,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c15",
+   "x": 330,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c16",
+   "x": 378,
+   "y": 124,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v1",
+   "x": 450,
+   "y": 134,
+   "text": "cur = -1   best = 2",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i2",
+   "x": 0,
+   "y": 190,
+   "text": "x =  4",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c20",
+   "x": 90,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c21",
+   "x": 138,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c22",
+   "x": 186,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c23",
+   "x": 234,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c24",
+   "x": 282,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c25",
+   "x": 330,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c26",
+   "x": 378,
+   "y": 178,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v2",
+   "x": 450,
+   "y": 188,
+   "text": "cur =  4   best = 4",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i3",
+   "x": 0,
+   "y": 244,
+   "text": "x = -1",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c30",
+   "x": 90,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c31",
+   "x": 138,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c32",
+   "x": 186,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c33",
+   "x": 234,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c34",
+   "x": 282,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c35",
+   "x": 330,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c36",
+   "x": 378,
+   "y": 232,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v3",
+   "x": 450,
+   "y": 242,
+   "text": "cur =  3   best = 4",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i4",
+   "x": 0,
+   "y": 298,
+   "text": "x =  2",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c40",
+   "x": 90,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c41",
+   "x": 138,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c42",
+   "x": 186,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c43",
+   "x": 234,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c44",
+   "x": 282,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c45",
+   "x": 330,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c46",
+   "x": 378,
+   "y": 286,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v4",
+   "x": 450,
+   "y": 296,
+   "text": "cur =  5   best = 5",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i5",
+   "x": 0,
+   "y": 352,
+   "text": "x = -5",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c50",
+   "x": 90,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c51",
+   "x": 138,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c52",
+   "x": 186,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c53",
+   "x": 234,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c54",
+   "x": 282,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c55",
+   "x": 330,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c56",
+   "x": 378,
+   "y": 340,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "opacity": 40,
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v5",
+   "x": 450,
+   "y": 350,
+   "text": "cur =  0   best = 5",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "i6",
+   "x": 0,
+   "y": 406,
+   "text": "x =  3",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "c60",
+   "x": 90,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c61",
+   "x": 138,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "-3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c62",
+   "x": 186,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c63",
+   "x": 234,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "-1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c64",
+   "x": 282,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c65",
+   "x": 330,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "-5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c66",
+   "x": 378,
+   "y": 394,
+   "width": 48,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "v6",
+   "x": 450,
+   "y": 404,
+   "text": "cur =  3   best = 5",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "e",
+   "x": 0,
+   "y": 452,
+   "text": "answer 5: the run [4, \u22121, 2]. At x = 4, cur was \u22121, so starting fresh beat extending.",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  }
+ ]
+}

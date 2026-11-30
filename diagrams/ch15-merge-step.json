@@ -1,0 +1,283 @@
+{
+ "title": "Merging [2, 4, 5, 7] and [1, 2, 3, 6]: pointers into each half, and at each step the smaller front element is appended to the output; four elements have been placed so far.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Merging two sorted halves: take the smaller front element each time",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 44,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 88,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 132,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "al",
+   "x": 0,
+   "y": 108,
+   "text": "left (i = 2)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 230,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 274,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 318,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 362,
+   "y": 60,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "bl",
+   "x": 230,
+   "y": 108,
+   "text": "right (j = 3)",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "o0",
+   "x": 0,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o1",
+   "x": 44,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o2",
+   "x": 88,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o3",
+   "x": 132,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o4",
+   "x": 176,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o5",
+   "x": 220,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o6",
+   "x": 264,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o7",
+   "x": 308,
+   "y": 150,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ol",
+   "x": 0,
+   "y": 198,
+   "text": "out",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 420,
+   "y": 60,
+   "text": "compare 5 and 6: take 5\n(ties take from the left,\nwhich keeps the sort stable)",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 0,
+   "y": 230,
+   "text": "Each comparison places one element: merging m + n elements takes O(m + n). It's chapter 7's\ntwo pointers, and chapter 13's merge of sorted lists, on Python lists.",
+   "fontSize": 14
+  }
+ ]
+}

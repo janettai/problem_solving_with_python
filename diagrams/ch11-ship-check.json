@@ -1,0 +1,313 @@
+{
+ "title": "With capacity 15 the weights 1 to 10 pack greedily into 5 days; with capacity 14 they need 6 days, so 15 is the smallest capacity that works.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Checking one capacity: load each day greedily until the next package won't fit",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "weights 1..10 in order, at most 5 days",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "c0",
+   "x": 0,
+   "y": 88,
+   "text": "capacity 15",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d00",
+   "x": 150,
+   "y": 80,
+   "width": 150,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1 2 3 4 5",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s00",
+   "x": 154,
+   "y": 126,
+   "text": "\u03a3 15",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d01",
+   "x": 308,
+   "y": 80,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "6 7",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s01",
+   "x": 312,
+   "y": 126,
+   "text": "\u03a3 13",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d02",
+   "x": 376,
+   "y": 80,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "8",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s02",
+   "x": 380,
+   "y": 126,
+   "text": "\u03a3 8",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d03",
+   "x": 424,
+   "y": 80,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "9",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s03",
+   "x": 428,
+   "y": 126,
+   "text": "\u03a3 9",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d04",
+   "x": 472,
+   "y": 80,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "10",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s04",
+   "x": 476,
+   "y": 126,
+   "text": "\u03a3 10",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "r0",
+   "x": 530,
+   "y": 88,
+   "text": "5 days: fits",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "c1",
+   "x": 0,
+   "y": 198,
+   "text": "capacity 14",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "d10",
+   "x": 150,
+   "y": 190,
+   "width": 120,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "1 2 3 4",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s10",
+   "x": 154,
+   "y": 236,
+   "text": "\u03a3 10",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d11",
+   "x": 278,
+   "y": 190,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "5 6",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s11",
+   "x": 282,
+   "y": 236,
+   "text": "\u03a3 11",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d12",
+   "x": 346,
+   "y": 190,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "7",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s12",
+   "x": 350,
+   "y": 236,
+   "text": "\u03a3 7",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d13",
+   "x": 394,
+   "y": 190,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "8",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s13",
+   "x": 398,
+   "y": 236,
+   "text": "\u03a3 8",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d14",
+   "x": 442,
+   "y": 190,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "9",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s14",
+   "x": 446,
+   "y": 236,
+   "text": "\u03a3 9",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d15",
+   "x": 490,
+   "y": 190,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "10",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s15",
+   "x": 494,
+   "y": 236,
+   "text": "\u03a3 10",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "r1",
+   "x": 548,
+   "y": 198,
+   "text": "6 days: too many",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

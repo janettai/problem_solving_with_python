@@ -1,0 +1,422 @@
+{
+ "title": "A 2-D range sum by inclusion and exclusion: the prefix rectangle to the wanted bottom-right corner, minus the strip above, minus the strip to the left, plus the top-left corner that was subtracted twice.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "2-D prefix sums: any rectangle from four corners",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "g00",
+   "x": 40,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g01",
+   "x": 86,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g02",
+   "x": 132,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g03",
+   "x": 178,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g04",
+   "x": 224,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g05",
+   "x": 270,
+   "y": 60,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g10",
+   "x": 40,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g11",
+   "x": 86,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g12",
+   "x": 132,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g13",
+   "x": 178,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g14",
+   "x": 224,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g15",
+   "x": 270,
+   "y": 106,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g20",
+   "x": 40,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g21",
+   "x": 86,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g22",
+   "x": 132,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g23",
+   "x": 178,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g24",
+   "x": 224,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g25",
+   "x": 270,
+   "y": 152,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g30",
+   "x": 40,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g31",
+   "x": 86,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g32",
+   "x": 132,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g33",
+   "x": 178,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g34",
+   "x": 224,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g35",
+   "x": 270,
+   "y": 198,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g40",
+   "x": 40,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g41",
+   "x": 86,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g42",
+   "x": 132,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g43",
+   "x": 178,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g44",
+   "x": 224,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "g45",
+   "x": 270,
+   "y": 244,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "big",
+   "x": 40,
+   "y": 60,
+   "width": 230,
+   "height": 184,
+   "strokeColor": "#1e40af",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "top",
+   "x": 40,
+   "y": 60,
+   "width": 230,
+   "height": 92,
+   "strokeStyle": "dashed",
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "lft",
+   "x": 40,
+   "y": 60,
+   "width": 92,
+   "height": 184,
+   "strokeStyle": "dashed",
+   "strokeColor": "#b91c1c",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 346,
+   "y": 60,
+   "text": "green = wanted rectangle",
+   "fontSize": 15,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 346,
+   "y": 90,
+   "text": "blue: everything above and left of its\nbottom-right corner",
+   "fontSize": 14,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 346,
+   "y": 140,
+   "text": "minus the strip above (red, dashed)\nminus the strip to the left (red, dashed)",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "k4",
+   "x": 346,
+   "y": 190,
+   "text": "plus the top-left corner, which was\nsubtracted twice",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k5",
+   "x": 346,
+   "y": 240,
+   "text": "= P[r2+1][c2+1] \u2212 P[r1][c2+1]\n  \u2212 P[r2+1][c1] + P[r1][c1]",
+   "fontSize": 14,
+   "mono": true
+  }
+ ]
+}

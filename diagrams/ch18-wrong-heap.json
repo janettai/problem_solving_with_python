@@ -1,0 +1,51 @@
+{
+ "title": "To keep the k largest values, a min-heap evicts the smallest; using a max-heap evicts the largest and keeps the wrong values, as [0, 1] with k = 1 shows.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: a max-heap of size k throws away the wrong end",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "[0, 1], k = 1: the largest is 1",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "a",
+   "x": 0,
+   "y": 70,
+   "text": "min-heap of size 1: push 0, push 1, pop smallest (0) \u2192 keeps 1 \u2713",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "b",
+   "x": 0,
+   "y": 100,
+   "text": "max-heap of size 1: push 0, push 1, pop largest  (1) \u2192 keeps 0 \u2717",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 150,
+   "text": "To keep the k LARGEST, evict the smallest of them: a MIN-heap. To keep the k smallest, a max-heap.\nThe heap's top is the element you're ready to throw away.",
+   "fontSize": 14
+  }
+ ]
+}

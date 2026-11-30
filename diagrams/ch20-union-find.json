@@ -1,0 +1,219 @@
+{
+ "title": "Two groups stored as trees, with roots 0 and 4 naming them; find follows parent arrows to the root and compresses the path, and union attaches the smaller tree's root under the larger one's.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Union-find: each group is a tree; its root names the group",
+   "fontSize": 22
+  },
+  {
+   "type": "arrow",
+   "id": "p1",
+   "x": 53.2,
+   "y": 142.4,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     32.4,
+     -43.2
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5
+  },
+  {
+   "type": "arrow",
+   "id": "p2",
+   "x": 146.8,
+   "y": 142.4,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -32.4,
+     -43.2
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5
+  },
+  {
+   "type": "arrow",
+   "id": "p3",
+   "x": 160.0,
+   "y": 218.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0,
+     -34.0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5
+  },
+  {
+   "type": "arrow",
+   "id": "p5",
+   "x": 340.0,
+   "y": 138.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0.0,
+     -34.0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5
+  },
+  {
+   "type": "ellipse",
+   "id": "n0",
+   "x": 78,
+   "y": 58,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "0",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "n1",
+   "x": 18,
+   "y": 138,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "n2",
+   "x": 138,
+   "y": 138,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "n3",
+   "x": 138,
+   "y": 218,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "n4",
+   "x": 318,
+   "y": 58,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "n5",
+   "x": 318,
+   "y": 138,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "5",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 440,
+   "y": 60,
+   "text": "find(3): follow parents 3 \u2192 2 \u2192 0; root 0",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 440,
+   "y": 90,
+   "text": "path compression: point 3 straight at 0",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 440,
+   "y": 130,
+   "text": "union(3, 5): roots 0 and 4 differ \u2192\nattach the smaller tree (4, size 2)\nunder the larger root (0, size 4)",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "k4",
+   "x": 440,
+   "y": 210,
+   "text": "same(a, b)?  find(a) = find(b)",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  }
+ ]
+}

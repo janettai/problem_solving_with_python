@@ -1,0 +1,241 @@
+{
+ "title": "Summing [3, 1, 4] recursively: each call adds its first element to the total of the rest, calls go down to the empty list, whose total is 0, and the results 4, 5, 8 come back up.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Recursion: each call waits for a smaller call, then finishes its own step",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 0,
+   "y": 60,
+   "width": 230,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "total([3, 1, 4])",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b0",
+   "x": 245,
+   "y": 72,
+   "text": "3 + total([1, 4])",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "r0",
+   "x": 440,
+   "y": 72,
+   "text": "= 8",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "d0",
+   "x": 30,
+   "y": 106,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     12
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 40,
+   "y": 120,
+   "width": 230,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "total([1, 4])",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b1",
+   "x": 285,
+   "y": 132,
+   "text": "1 + total([4])",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "r1",
+   "x": 480,
+   "y": 132,
+   "text": "= 5",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "d1",
+   "x": 70,
+   "y": 166,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     12
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 80,
+   "y": 180,
+   "width": 230,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "total([4])",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 325,
+   "y": 192,
+   "text": "4 + total([])",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "r2",
+   "x": 520,
+   "y": 192,
+   "text": "= 4",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "d2",
+   "x": 110,
+   "y": 226,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     12
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 120,
+   "y": 240,
+   "width": 230,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "total([])",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "b3",
+   "x": 365,
+   "y": 252,
+   "text": "base case",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "r3",
+   "x": 560,
+   "y": 252,
+   "text": "= 0",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "up",
+   "x": 640,
+   "y": 250,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -180
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d",
+   "label": {
+    "text": "results come back up",
+    "fontSize": 13,
+    "strokeColor": "#15803d"
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 310,
+   "text": "Going down: each call makes the problem smaller. At the base case, the answer is immediate.\nComing back up: each waiting call uses its smaller answer to finish its own step.",
+   "fontSize": 14
+  }
+ ]
+}

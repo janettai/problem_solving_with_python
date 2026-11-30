@@ -1,0 +1,365 @@
+{
+ "title": "Positions of left and right at each step on abcabcbb: both only move forward, right n times and left at most n times in total, so the nested shrinking loop costs O(n) overall.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Two pointers, each moving only forward: at most 2n moves in total",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "g0",
+   "x": 40,
+   "y": 70,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l0",
+   "x": 40,
+   "y": 60,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 60,
+   "y": 60,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g1",
+   "x": 40,
+   "y": 96,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l1",
+   "x": 40,
+   "y": 86,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 100,
+   "y": 86,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g2",
+   "x": 40,
+   "y": 122,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l2",
+   "x": 40,
+   "y": 112,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 140,
+   "y": 112,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g3",
+   "x": 40,
+   "y": 148,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l3",
+   "x": 80,
+   "y": 138,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 180,
+   "y": 138,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g4",
+   "x": 40,
+   "y": 174,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l4",
+   "x": 120,
+   "y": 164,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r4",
+   "x": 220,
+   "y": 164,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g5",
+   "x": 40,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l5",
+   "x": 160,
+   "y": 190,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r5",
+   "x": 260,
+   "y": 190,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g6",
+   "x": 40,
+   "y": 226,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l6",
+   "x": 240,
+   "y": 216,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r6",
+   "x": 300,
+   "y": 216,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "g7",
+   "x": 40,
+   "y": 252,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "l7",
+   "x": 320,
+   "y": 242,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#ffc9c9",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r7",
+   "x": 340,
+   "y": 242,
+   "width": 16,
+   "height": 20,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 400,
+   "y": 70,
+   "text": "red: left    green: right",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 400,
+   "y": 100,
+   "text": "right moves n times in total.\nleft moves at most n times in total,\nhowever the moves are spread out.\nSo the inner while loop costs O(n)\nacross the whole run, not per step.",
+   "fontSize": 14
+  }
+ ]
+}

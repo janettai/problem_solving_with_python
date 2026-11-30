@@ -1,0 +1,510 @@
+{
+ "title": "Keys are hashed to a slot number: cat goes to slot 3, dog to slot 6, and owl also hashes to 3, finds it taken, and is placed in another slot; lookups repeat the same steps, so with few collisions they take constant time on average.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A hash table: the key's hash picks a slot",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "k0",
+   "x": 0,
+   "y": 70,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "\"cat\"",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "h0",
+   "x": 92,
+   "y": 92,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0",
+   "x": 144,
+   "y": 70,
+   "width": 170,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "hash \u2192 \u2026 mod 8 = 3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k1",
+   "x": 0,
+   "y": 140,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "\"dog\"",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "h1",
+   "x": 92,
+   "y": 162,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "f1",
+   "x": 144,
+   "y": 140,
+   "width": 170,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "hash \u2192 \u2026 mod 8 = 6",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k2",
+   "x": 0,
+   "y": 210,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "\"owl\"",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "h2",
+   "x": 92,
+   "y": 232,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2",
+   "x": 144,
+   "y": 210,
+   "width": 170,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "hash \u2192 \u2026 mod 8 = 3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 480,
+   "y": 50,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si0",
+   "x": 455,
+   "y": 60,
+   "text": "0",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 480,
+   "y": 90,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si1",
+   "x": 455,
+   "y": 100,
+   "text": "1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 480,
+   "y": 130,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si2",
+   "x": 455,
+   "y": 140,
+   "text": "2",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 480,
+   "y": 170,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si3",
+   "x": 455,
+   "y": 180,
+   "text": "3",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 480,
+   "y": 210,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si4",
+   "x": 455,
+   "y": 220,
+   "text": "4",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s5",
+   "x": 480,
+   "y": 250,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si5",
+   "x": 455,
+   "y": 260,
+   "text": "5",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s6",
+   "x": 480,
+   "y": 290,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si6",
+   "x": 455,
+   "y": 300,
+   "text": "6",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s7",
+   "x": 480,
+   "y": 330,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "roughness": 0,
+   "label": {
+    "text": "",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "si7",
+   "x": 455,
+   "y": 340,
+   "text": "7",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "cat",
+   "x": 480,
+   "y": 170,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "\"cat\" \u2192 1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "dog",
+   "x": 480,
+   "y": 290,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "\"dog\" \u2192 2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "owl",
+   "x": 480,
+   "y": 210,
+   "width": 160,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "\"owl\" \u2192 3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a0",
+   "x": 316,
+   "y": 92,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     162,
+     88
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 316,
+   "y": 162,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     162,
+     138
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 316,
+   "y": 232,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     162,
+     -52
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 642,
+   "y": 190,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     40
+    ],
+    [
+     2,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "ta",
+   "x": 680,
+   "y": 200,
+   "text": "slot taken:\ntry another",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 300,
+   "text": "Finding a key repeats the same steps:\nhash it, go to its slot, compare.\nWith few collisions that's O(1) on average.",
+   "fontSize": 14
+  }
+ ]
+}

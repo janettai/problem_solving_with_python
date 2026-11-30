@@ -1,0 +1,394 @@
+{
+ "title": "Processing {[]()} with a stack: opening brackets are pushed, each closing bracket pops and must match the top, and the stack is empty at the end; in ([)] the closing parenthesis meets [ on top, so it is invalid.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Matching brackets with a stack",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "\"{[]()}\" is valid; \"([)]\" is not",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 20,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "{",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0_0",
+   "x": 12,
+   "y": 212,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s0_base",
+   "x": 6,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 0,
+   "y": 256,
+   "text": "push",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 150,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "[",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1_0",
+   "x": 142,
+   "y": 212,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1_1",
+   "x": 142,
+   "y": 184,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "[",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s1_base",
+   "x": 136,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 130,
+   "y": 256,
+   "text": "push",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 280,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "]",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2_0",
+   "x": 272,
+   "y": 212,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s2_base",
+   "x": 266,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 260,
+   "y": 256,
+   "text": "pop [: matches",
+   "fontSize": 12,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 410,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "(",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3_0",
+   "x": 402,
+   "y": 212,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3_1",
+   "x": 402,
+   "y": 184,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "(",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s3_base",
+   "x": 396,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m3",
+   "x": 390,
+   "y": 256,
+   "text": "push",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c4",
+   "x": 540,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": ")",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s4_0",
+   "x": 532,
+   "y": 212,
+   "width": 60,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s4_base",
+   "x": 526,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m4",
+   "x": 520,
+   "y": 256,
+   "text": "pop (: matches",
+   "fontSize": 12,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "c5",
+   "x": 670,
+   "y": 60,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "}",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "s5_base",
+   "x": 656,
+   "y": 240,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "m5",
+   "x": 650,
+   "y": 256,
+   "text": "pop {: matches; stack empty \u2192 valid",
+   "fontSize": 12,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "b",
+   "x": 0,
+   "y": 310,
+   "text": "\"([)]\": at ')' the top is '[' \u2192 mismatch \u2192 invalid, even though every bracket has a partner.",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

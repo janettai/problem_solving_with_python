@@ -1,0 +1,82 @@
+{
+ "title": "The shrinking window fails on [-1, 4, 4] with target 8: the running sum never reaches 8 because the -1 is never dropped, so it reports none instead of 2; the window rule assumes non-negative numbers.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Why the shrinking window needs non-negative numbers",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "shortest subarray with sum \u2265 8 in [\u22121, 4, 4]: the answer is 2 ([4, 4])",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 0,
+   "y": 80,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "-1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 56,
+   "y": 80,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 112,
+   "y": 80,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 200,
+   "y": 80,
+   "text": "window sums as right moves: \u22121, 3, 7\nnever \u2265 8, so the window never shrinks,\nand the \u22121 is never dropped: answer \"none\"",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 0,
+   "y": 160,
+   "text": "With only non-negative numbers, dropping an element from the left can't increase the sum,\nand adding on the right can't decrease it. A negative number breaks both, and the window's\nrule for when to move left stops being correct. Prefix sums (chapter 9) are the starting point instead.",
+   "fontSize": 14
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "title": "The decision tree for subsets of [1, 2, 3]: at each level the next element is skipped or taken, and the eight leaves are the eight subsets.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Every subset of [1, 2, 3]: a tree of include / exclude decisions",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "n0420",
+   "x": 420,
+   "y": 50,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n0420a0",
+   "x": 452,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -220,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n0420l0",
+   "x": 294.0,
+   "y": 90,
+   "text": "skip 1",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n1200",
+   "x": 200,
+   "y": 120,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n1200a0",
+   "x": 232,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -110.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n1200l0",
+   "x": 129.0,
+   "y": 160,
+   "text": "skip 2",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n290",
+   "x": 90.0,
+   "y": 190,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n290a0",
+   "x": 122.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n290l0",
+   "x": 46.5,
+   "y": 230,
+   "text": "skip 3",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n335",
+   "x": 35.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n290a1",
+   "x": 122.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n290l1",
+   "x": 153.5,
+   "y": 230,
+   "text": "take 3",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n33145",
+   "x": 145.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{3}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n1200a1",
+   "x": 232,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     110.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n1200l1",
+   "x": 291.0,
+   "y": 160,
+   "text": "take 2",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n22310",
+   "x": 310.0,
+   "y": 190,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{2}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n22310a0",
+   "x": 342.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n22310l0",
+   "x": 266.5,
+   "y": 230,
+   "text": "skip 3",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n23255",
+   "x": 255.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{2}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n22310a1",
+   "x": 342.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n22310l1",
+   "x": 373.5,
+   "y": 230,
+   "text": "take 3",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n233365",
+   "x": 365.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{2,3}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n0420a1",
+   "x": 452,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     220,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n0420l1",
+   "x": 566.0,
+   "y": 90,
+   "text": "take 1",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n11640",
+   "x": 640,
+   "y": 120,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n11640a0",
+   "x": 672,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -110.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n11640l0",
+   "x": 569.0,
+   "y": 160,
+   "text": "skip 2",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n12530",
+   "x": 530.0,
+   "y": 190,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n12530a0",
+   "x": 562.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n12530l0",
+   "x": 486.5,
+   "y": 230,
+   "text": "skip 3",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n13475",
+   "x": 475.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n12530a1",
+   "x": 562.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n12530l1",
+   "x": 593.5,
+   "y": 230,
+   "text": "take 3",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n133585",
+   "x": 585.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1,3}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n11640a1",
+   "x": 672,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     110.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n11640l1",
+   "x": 731.0,
+   "y": 160,
+   "text": "take 2",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n122750",
+   "x": 750.0,
+   "y": 190,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1,2}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n122750a0",
+   "x": 782.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n122750l0",
+   "x": 706.5,
+   "y": 230,
+   "text": "skip 3",
+   "fontSize": 11,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "n123695",
+   "x": 695.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1,2}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "n122750a1",
+   "x": 782.0,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     55.0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "n122750l1",
+   "x": 813.5,
+   "y": 230,
+   "text": "take 3",
+   "fontSize": 11,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "n1233805",
+   "x": 805.0,
+   "y": 260,
+   "width": 64,
+   "height": 30,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "{1,2,3}",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 330,
+   "text": "depth = number of decisions = n; leaves = 2\u207f subsets (green). The path from the root to a leaf is the subset.",
+   "fontSize": 14
+  }
+ ]
+}

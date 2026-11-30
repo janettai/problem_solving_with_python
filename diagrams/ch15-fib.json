@@ -1,0 +1,570 @@
+{
+ "title": "The call tree of fib(5): fib(3) appears twice and fib(2) three times, showing how plain recursion repeats work; fib(30) makes over 2.6 million calls.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Plain recursion can repeat work: the calls made by fib(5)",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "f1",
+   "x": 380,
+   "y": 50,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(5)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f1a0",
+   "x": 409,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -190,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f2",
+   "x": 190,
+   "y": 110,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffffff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(4)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f2a0",
+   "x": 219,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -95.0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f3",
+   "x": 95.0,
+   "y": 170,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(3)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f3a0",
+   "x": 124.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f4",
+   "x": 47.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(2)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f4a0",
+   "x": 76.5,
+   "y": 260,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -23.75,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f5",
+   "x": 23.75,
+   "y": 290,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(1)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f4a1",
+   "x": 76.5,
+   "y": 260,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     23.75,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f6",
+   "x": 71.25,
+   "y": 290,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(0)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f3a1",
+   "x": 124.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f7",
+   "x": 142.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(1)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f2a1",
+   "x": 219,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     95.0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f8",
+   "x": 285.0,
+   "y": 170,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(2)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f8a0",
+   "x": 314.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f9",
+   "x": 237.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(1)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f8a1",
+   "x": 314.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f10",
+   "x": 332.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(0)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f1a1",
+   "x": 409,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     190,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f11",
+   "x": 570,
+   "y": 110,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(3)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f11a0",
+   "x": 599,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -95.0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f12",
+   "x": 475.0,
+   "y": 170,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(2)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f12a0",
+   "x": 504.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f13",
+   "x": 427.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(1)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f12a1",
+   "x": 504.0,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     47.5,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f14",
+   "x": 522.5,
+   "y": 230,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(0)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "f11a1",
+   "x": 599,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     95.0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "f15",
+   "x": 665.0,
+   "y": 170,
+   "width": 58,
+   "height": 30,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "fib(1)",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 330,
+   "text": "fib(3) (yellow) is computed 2 times, fib(2) (orange) 3 times. fib(30) makes 2,692,537 calls.\nRemembering each answer (chapter 22) computes each of the 31 values once.",
+   "fontSize": 14
+  }
+ ]
+}

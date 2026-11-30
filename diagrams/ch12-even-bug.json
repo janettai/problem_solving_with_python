@@ -1,0 +1,99 @@
+{
+ "title": "Checking only odd centres on bb finds two palindromes of length 1 and misses bb, which has an even centre between the two characters.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: only odd centres",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "shrunk failing input: \"bb\"",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 0,
+   "y": 90,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 56,
+   "y": 90,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o1",
+   "x": 22,
+   "y": 72,
+   "width": 12,
+   "height": 12,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "o2",
+   "x": 78,
+   "y": 72,
+   "width": 12,
+   "height": 12,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "ev",
+   "x": 50,
+   "y": 72,
+   "width": 12,
+   "height": 12,
+   "backgroundColor": "#ffd8a8",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 150,
+   "y": 92,
+   "text": "odd centres find \"b\" and \"b\": length 1\nthe even centre between them finds \"bb\": length 2",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 0,
+   "y": 160,
+   "text": "Odd-only code passes \"racecar\", \"aba\" and \"babad\"; any even-length answer breaks it.",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

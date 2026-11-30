@@ -1,0 +1,163 @@
+{
+ "title": "At each element x, the best run ending at x either extends the best run ending just before it (cur + x) or starts fresh at x; take the larger, which means starting fresh exactly when cur is negative.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": -40,
+   "text": "At each element: extend the best run, or start again?",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "q0",
+   "x": 0,
+   "y": 60,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "\u2026",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q1",
+   "x": 60,
+   "y": 60,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "-1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q2",
+   "x": 120,
+   "y": 60,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q3",
+   "x": 180,
+   "y": 60,
+   "width": 60,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c",
+   "x": 0,
+   "y": 112,
+   "text": "best sum of a run ending just before x: cur",
+   "fontSize": 14,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 250,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     -30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 250,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "e",
+   "x": 330,
+   "y": 24,
+   "width": 300,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "extend:  cur + x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s",
+   "x": 330,
+   "y": 96,
+   "width": 300,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "start fresh:  x",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 650,
+   "y": 40,
+   "text": "new cur = the larger of the two",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 650,
+   "y": 70,
+   "text": "start fresh exactly when cur < 0:\na negative prefix only makes things worse",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

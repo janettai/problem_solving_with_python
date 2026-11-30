@@ -1,0 +1,192 @@
+{
+ "title": "With a dummy node in front of the list, removing the head works like removing any other node: the dummy's next reference skips it, and dummy.next is the new head.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A dummy node before the head: removing the first node is no longer special",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "remove the 2nd node from the end of [0, 0] (that's the head)",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "dv",
+   "x": 0,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "\u00b7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "dn",
+   "x": 44,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "h0v",
+   "x": 130,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h0n",
+   "x": 174,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "h1v",
+   "x": 260,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h1n",
+   "x": 304,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 56,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 186,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "nn",
+   "x": 336,
+   "y": 90,
+   "text": "none",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "skip",
+   "x": 50,
+   "y": 122,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     230,
+     30
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d",
+   "label": {
+    "text": "dummy.next \u2190 dummy.next.next",
+    "fontSize": 13,
+    "strokeColor": "#15803d"
+   }
+  },
+  {
+   "type": "text",
+   "id": "dl",
+   "x": 0,
+   "y": 60,
+   "text": "dummy",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 190,
+   "text": "Without the dummy, \"the node before the one to remove\" doesn't exist when removing the head,\nand code that forgets that case leaves the list unchanged. Return dummy.next as the new head.",
+   "fontSize": 14
+  }
+ ]
+}

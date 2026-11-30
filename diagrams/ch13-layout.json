@@ -1,0 +1,347 @@
+{
+ "title": "A Python list stores elements in one row so indexing is one step; a linked list stores nodes anywhere in memory, each pointing to the next, so reaching a node means following arrows from the head.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A list in one row vs a linked list scattered and connected",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 70,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai0",
+   "x": 20.0,
+   "y": 114,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 50,
+   "y": 70,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai1",
+   "x": 70.0,
+   "y": 114,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 100,
+   "y": 70,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai2",
+   "x": 120.0,
+   "y": 114,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 150,
+   "y": 70,
+   "width": 50,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai3",
+   "x": 170.0,
+   "y": 114,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "al",
+   "x": 0,
+   "y": 46,
+   "text": "Python list: A[2] is one step",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "ll",
+   "x": 300,
+   "y": 46,
+   "text": "linked list: reaching the third node means following two arrows",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "n0v",
+   "x": 300,
+   "y": 80,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n0n",
+   "x": 344,
+   "y": 80,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "n1v",
+   "x": 420,
+   "y": 170,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1n",
+   "x": 464,
+   "y": 170,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "n2v",
+   "x": 540,
+   "y": 100,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2n",
+   "x": 584,
+   "y": 100,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "rectangle",
+   "id": "n3v",
+   "x": 660,
+   "y": 190,
+   "width": 44,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3n",
+   "x": 704,
+   "y": 190,
+   "width": 22,
+   "height": 40,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "arrow",
+   "id": "e0",
+   "x": 356,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     64,
+     90
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "arrow",
+   "id": "e1",
+   "x": 476,
+   "y": 190,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     64,
+     -70
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "arrow",
+   "id": "e2",
+   "x": 596,
+   "y": 120,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     64,
+     90
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "arrow",
+   "id": "e3",
+   "x": 716,
+   "y": 210,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "nl",
+   "x": 760,
+   "y": 200,
+   "text": "none",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "h",
+   "x": 300,
+   "y": 250,
+   "text": "head",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "hh",
+   "x": 320,
+   "y": 246,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -124
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 330,
+   "text": "Each node holds a value and a reference to the next node (gray). Inserting or removing\nat a known node is O(1): change one or two arrows. Finding the i-th node is O(i).",
+   "fontSize": 14
+  }
+ ]
+}

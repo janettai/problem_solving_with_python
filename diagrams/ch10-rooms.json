@@ -1,0 +1,257 @@
+{
+ "title": "Four meetings on a timeline and the sorted list of start and end events; the running count of rooms in use peaks at 2, provided an end at the same time as a start is processed first.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Meeting rooms: sweep through starts (+1) and ends (\u22121)",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 0,
+   "y": 50,
+   "width": 600,
+   "height": 24,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "0\u201330",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 100,
+   "y": 82,
+   "width": 100,
+   "height": 24,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5\u201310",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 200,
+   "y": 114,
+   "width": 100,
+   "height": 24,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "10\u201315",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 300,
+   "y": 146,
+   "width": 100,
+   "height": 24,
+   "backgroundColor": "#d0bfff",
+   "label": {
+    "text": "15\u201320",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "Rax",
+   "x": 0,
+   "y": 182,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     600,
+     0
+    ]
+   ],
+   "strokeColor": "#757575",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "Rt0",
+   "x": -4,
+   "y": 188,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt5",
+   "x": 96,
+   "y": 188,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt10",
+   "x": 196,
+   "y": 188,
+   "text": "10",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt15",
+   "x": 296,
+   "y": 188,
+   "text": "15",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt20",
+   "x": 396,
+   "y": 188,
+   "text": "20",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt25",
+   "x": 496,
+   "y": 188,
+   "text": "25",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Rt30",
+   "x": 596,
+   "y": 188,
+   "text": "30",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "eh",
+   "x": 700,
+   "y": 40,
+   "text": "events, sorted (ends before starts at a tie)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "e0",
+   "x": 700,
+   "y": 64,
+   "text": "t =  0  +1 start  rooms in use: 1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "e1",
+   "x": 700,
+   "y": 90,
+   "text": "t =  5  +1 start  rooms in use: 2",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "e2",
+   "x": 700,
+   "y": 116,
+   "text": "t = 10  \u22121 end    rooms in use: 1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "e3",
+   "x": 700,
+   "y": 142,
+   "text": "t = 10  +1 start  rooms in use: 2",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "e4",
+   "x": 700,
+   "y": 168,
+   "text": "t = 15  \u22121 end    rooms in use: 1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "e5",
+   "x": 700,
+   "y": 194,
+   "text": "t = 15  +1 start  rooms in use: 2",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "e6",
+   "x": 700,
+   "y": 220,
+   "text": "t = 20  \u22121 end    rooms in use: 1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "e7",
+   "x": 700,
+   "y": 246,
+   "text": "t = 30  \u22121 end    rooms in use: 0",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 240,
+   "text": "The answer is the largest running count: 2.\nAt t = 10 and t = 15 one meeting ends as another starts. Processing the end first\nlets the room be reused; processing the start first would count 3.",
+   "fontSize": 14
+  }
+ ]
+}

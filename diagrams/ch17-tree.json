@@ -1,0 +1,199 @@
+{
+ "title": "A binary tree with root 1, children 2 and 3, and 2's children 4 and 5; the root has no parent, leaves have no children, and every node roots its own subtree.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A binary tree: every node has at most two children",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "ae12",
+   "x": 244.38262381113938,
+   "y": 72.49390095108849,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -68.76524762227879,
+     55.01219809782303
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ae13",
+   "x": 275.6173761888606,
+   "y": 72.49390095108849,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     68.76524762227879,
+     55.01219809782303
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ae24",
+   "x": 148.0,
+   "y": 156.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -36.0,
+     48.0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "ae25",
+   "x": 172.0,
+   "y": 156.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36.0,
+     48.0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "ellipse",
+   "id": "an1",
+   "x": 240,
+   "y": 40,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "an2",
+   "x": 140,
+   "y": 120,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "an3",
+   "x": 340,
+   "y": 120,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "an4",
+   "x": 80,
+   "y": 200,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "4",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "an5",
+   "x": 200,
+   "y": 200,
+   "width": 40,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 440,
+   "y": 50,
+   "text": "root (yellow): the node with no parent",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 440,
+   "y": 80,
+   "text": "leaves (green): nodes with no children",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 440,
+   "y": 110,
+   "text": "each node is the root of its own subtree:\n2, 4, 5 form the left subtree of 1",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k4",
+   "x": 440,
+   "y": 170,
+   "text": "height of a node = edges on the longest\ndownward path to a leaf (1 has height 2)",
+   "fontSize": 14
+  }
+ ]
+}

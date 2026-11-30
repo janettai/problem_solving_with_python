@@ -1,0 +1,257 @@
+{
+ "title": "On a number line, the values 1 to 4 form a run of length 4 and 6 to 7 a run of length 2; only the green run starts (1, 6, 100, 200), whose predecessor is missing, begin a count.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Longest consecutive run: [100, 4, 200, 1, 3, 2, 6, 7]",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "start counting only where x \u2212 1 is missing",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 40,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "opacity": 40,
+   "roughness": 0,
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 102,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 1,
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 164,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 226,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 288,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 350,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "opacity": 40,
+   "roughness": 0,
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n6",
+   "x": 412,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 1,
+   "label": {
+    "text": "6",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n7",
+   "x": 474,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 1,
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n8",
+   "x": 536,
+   "y": 80,
+   "width": 56,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "opacity": 40,
+   "roughness": 0,
+   "label": {
+    "text": "8",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n100",
+   "x": 628,
+   "y": 80,
+   "width": 64,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "100",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n200",
+   "x": 708,
+   "y": 80,
+   "width": 64,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "200",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "run1",
+   "x": 106,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     240,
+     0
+    ]
+   ],
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "r1",
+   "x": 102,
+   "y": 150,
+   "text": "1 \u2192 2 \u2192 3 \u2192 4: length 4",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "line",
+   "id": "run2",
+   "x": 416,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     116,
+     0
+    ]
+   ],
+   "strokeColor": "#15803d",
+   "strokeWidth": 3,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "r2",
+   "x": 412,
+   "y": 150,
+   "text": "6 \u2192 7: 2",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 40,
+   "y": 200,
+   "text": "green: run starts (x \u2212 1 not in the set): count from here\nblue: inside a run: skip, its start will count it\nfaded: not in the set",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

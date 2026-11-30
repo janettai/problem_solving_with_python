@@ -1,0 +1,215 @@
+{
+ "title": "A 4-queens solution with queens in columns 1, 3, 0, 2, one per row; pruning attacked columns and diagonals with three sets cuts the search for n = 7 from 960,800 nodes to 552.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "4-queens: one queen per row; prune any square attacked from above",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "q00",
+   "x": 0,
+   "y": 50,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q01",
+   "x": 46,
+   "y": 50,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "\u265b",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q02",
+   "x": 92,
+   "y": 50,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q03",
+   "x": 138,
+   "y": 50,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q10",
+   "x": 0,
+   "y": 96,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q11",
+   "x": 46,
+   "y": 96,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q12",
+   "x": 92,
+   "y": 96,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q13",
+   "x": 138,
+   "y": 96,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "\u265b",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q20",
+   "x": 0,
+   "y": 142,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "\u265b",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q21",
+   "x": 46,
+   "y": 142,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q22",
+   "x": 92,
+   "y": 142,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q23",
+   "x": 138,
+   "y": 142,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q30",
+   "x": 0,
+   "y": 188,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q31",
+   "x": 46,
+   "y": 188,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "q32",
+   "x": 92,
+   "y": 188,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "\u265b",
+    "fontSize": 20
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q33",
+   "x": 138,
+   "y": 188,
+   "width": 46,
+   "height": 46,
+   "backgroundColor": "#ffffff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 230,
+   "y": 60,
+   "text": "a solution: columns (1, 3, 0, 2)",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "k2",
+   "x": 230,
+   "y": 90,
+   "text": "prune with three sets of what's taken:\ncolumns c, diagonals r \u2212 c, anti-diagonals r + c",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "k3",
+   "x": 230,
+   "y": 150,
+   "text": "nodes visited:\n n = 7: 552 with pruning, 960,800 without\n n = 8: 2,057 with pruning; 92 solutions",
+   "fontSize": 14,
+   "mono": true
+  }
+ ]
+}

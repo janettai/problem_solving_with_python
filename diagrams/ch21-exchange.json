@@ -1,0 +1,247 @@
+{
+ "title": "An optimal schedule 2\u20136, 7\u20139, 10\u201313 and greedy's first choice 1\u20134, which ends earlier; swapping it in keeps the schedule valid and the same size, which shows some optimal schedule starts with the greedy choice.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "The exchange argument: greedy's first choice can replace optimal's",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "o",
+   "x": 0,
+   "y": 50,
+   "text": "some optimal schedule:",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "o0",
+   "x": 228,
+   "y": 40,
+   "width": 136,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "2\u20136",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o1",
+   "x": 398,
+   "y": 40,
+   "width": 68,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "7\u20139",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o2",
+   "x": 500,
+   "y": 40,
+   "width": 102,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "10\u201313",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "g",
+   "x": 0,
+   "y": 110,
+   "text": "greedy's first choice g (ends earliest of all):",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "gg",
+   "x": 194,
+   "y": 130,
+   "width": 102,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1\u20134",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "s",
+   "x": 0,
+   "y": 180,
+   "text": "swap it in for the optimal's first:",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 194,
+   "y": 200,
+   "width": 102,
+   "height": 22,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1\u20134",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 398,
+   "y": 200,
+   "width": 68,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "7\u20139",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 500,
+   "y": 200,
+   "width": 102,
+   "height": 22,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "10\u201313",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "Xax",
+   "x": 160,
+   "y": 236,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     476,
+     0
+    ]
+   ],
+   "strokeColor": "#757575",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "Xt0",
+   "x": 156,
+   "y": 242,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt2",
+   "x": 224,
+   "y": 242,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt4",
+   "x": 292,
+   "y": 242,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt6",
+   "x": 360,
+   "y": 242,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt8",
+   "x": 428,
+   "y": 242,
+   "text": "8",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt10",
+   "x": 496,
+   "y": 242,
+   "text": "10",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt12",
+   "x": 564,
+   "y": 242,
+   "text": "12",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "Xt14",
+   "x": 632,
+   "y": 242,
+   "text": "14",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 270,
+   "text": "g ends no later than the optimal's first interval, so it can't overlap the optimal's second.\nThe swapped schedule is just as large, and starts with greedy's choice. Repeat for the rest.",
+   "fontSize": 14
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "title": "Day by day, a stack of earlier days still waiting for a warmer temperature: each new day pops every colder day from the top and records how long it waited, then is pushed itself, so the stack stays decreasing.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Days until a warmer day: a stack of days still waiting",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "temperatures [73, 74, 75, 71, 69, 72, 76, 73]; the stack stays decreasing",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d0",
+   "x": 0,
+   "y": 70,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "73",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s00",
+   "x": 90,
+   "y": 70,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "73",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 420,
+   "y": 78,
+   "text": "nothing warmer to resolve",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d1",
+   "x": 0,
+   "y": 114,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "74",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s11",
+   "x": 90,
+   "y": 114,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "74",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 420,
+   "y": 122,
+   "text": "answers: day 0: 1",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d2",
+   "x": 0,
+   "y": 158,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "75",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s22",
+   "x": 90,
+   "y": 158,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "75",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 420,
+   "y": 166,
+   "text": "answers: day 1: 1",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d3",
+   "x": 0,
+   "y": 202,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "71",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s32",
+   "x": 90,
+   "y": 202,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "75",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s33",
+   "x": 146,
+   "y": 202,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "71",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m3",
+   "x": 420,
+   "y": 210,
+   "text": "nothing warmer to resolve",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d4",
+   "x": 0,
+   "y": 246,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "69",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s42",
+   "x": 90,
+   "y": 246,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "75",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s43",
+   "x": 146,
+   "y": 246,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "71",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s44",
+   "x": 202,
+   "y": 246,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "69",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m4",
+   "x": 420,
+   "y": 254,
+   "text": "nothing warmer to resolve",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d5",
+   "x": 0,
+   "y": 290,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "72",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s52",
+   "x": 90,
+   "y": 290,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "75",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s55",
+   "x": 146,
+   "y": 290,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "72",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m5",
+   "x": 420,
+   "y": 298,
+   "text": "answers: day 4: 1, day 3: 2",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d6",
+   "x": 0,
+   "y": 334,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "76",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s66",
+   "x": 90,
+   "y": 334,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "76",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m6",
+   "x": 420,
+   "y": 342,
+   "text": "answers: day 5: 1, day 2: 4",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "d7",
+   "x": 0,
+   "y": 378,
+   "width": 64,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "73",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s76",
+   "x": 90,
+   "y": 378,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "76",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s77",
+   "x": 146,
+   "y": 378,
+   "width": 52,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "73",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m7",
+   "x": 420,
+   "y": 386,
+   "text": "nothing warmer to resolve",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "k",
+   "x": 0,
+   "y": 426,
+   "text": "yellow: today. blue: the stack (oldest at the left) of days still waiting for a warmer day.\nEach day is pushed once and popped at most once: O(n). Days left at the end get 0.",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

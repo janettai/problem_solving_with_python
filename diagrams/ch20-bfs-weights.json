@@ -1,0 +1,174 @@
+{
+ "title": "With edge weights 10 from 0 to 1 and 1 plus 1 through vertex 2, BFS records distance 10 for vertex 1 because it discovers it first, while the shortest path costs 2.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": -30,
+   "text": "Break it: BFS ignores weights",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "be0",
+   "x": 82.0,
+   "y": 100.0,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     196.0,
+     0.0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "bw0",
+   "x": 176.0,
+   "y": 106.0,
+   "text": "10",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "line",
+   "id": "be1",
+   "x": 77.6,
+   "y": 113.2,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     84.80000000000001,
+     63.599999999999994
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "bw1",
+   "x": 107.6,
+   "y": 148.2,
+   "text": "1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "line",
+   "id": "be2",
+   "x": 197.6,
+   "y": 176.8,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     84.80000000000001,
+     -63.599999999999994
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1.5,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "bw2",
+   "x": 244.4,
+   "y": 148.2,
+   "text": "1",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "ellipse",
+   "id": "bn0",
+   "x": 38,
+   "y": 78,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "bn1",
+   "x": 278,
+   "y": 78,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "1",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "bn2",
+   "x": 158,
+   "y": 168,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "2",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 380,
+   "y": 60,
+   "text": "BFS discovers 1 directly from 0: distance 10,\nand never revisits it",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 380,
+   "y": 120,
+   "text": "the shortest path is 0 \u2192 2 \u2192 1: 1 + 1 = 2",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "n3",
+   "x": 0,
+   "y": 240,
+   "text": "BFS's \"first discovery is shortest\" counts edges. With weights, the first path found\nisn't the cheapest. Use Dijkstra (a heap ordered by distance), or BFS only when all weights are equal.",
+   "fontSize": 14
+  }
+ ]
+}

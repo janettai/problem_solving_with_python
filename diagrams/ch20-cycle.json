@@ -1,0 +1,99 @@
+{
+ "title": "Two tasks that each require the other both have in-degree 1, so Kahn's algorithm takes nothing; an order shorter than the number of tasks signals a cycle.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Break it: a cycle leaves nothing to start from",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "edges 0 \u2192 1 and 1 \u2192 0",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "ellipse",
+   "id": "cn0",
+   "x": 38,
+   "y": 88,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "0",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "ellipse",
+   "id": "cn1",
+   "x": 178,
+   "y": 88,
+   "width": 44,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "1",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "c1",
+   "x": 82,
+   "y": 98,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     94,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "arrow",
+   "id": "c2",
+   "x": 178,
+   "y": 122,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -94,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 280,
+   "y": 80,
+   "text": "both tasks have in-degree 1: no task is ready.\nThe queue starts empty and the order is [ ].\nIf the order has fewer than n tasks, there's a cycle:\nreport \"impossible\", don't return a partial order.",
+   "fontSize": 14
+  }
+ ]
+}

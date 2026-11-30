@@ -1,0 +1,326 @@
+{
+ "title": "The six-step method: understand, examples, brute force, find the bottleneck, improve, verify; a slow result loops back to the bottleneck, a wrong answer loops back to understanding.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "The method: the same six steps for every problem",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 0,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "1. Understand",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n0",
+   "x": 4,
+   "y": 128,
+   "text": "restate it; inputs,\noutputs, constraints",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a0",
+   "x": 157,
+   "y": 88,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 175,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "2. Examples",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 179,
+   "y": 128,
+   "text": "small cases by hand,\nincluding edge cases",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 332,
+   "y": 88,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 350,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "3. Brute force",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 354,
+   "y": 128,
+   "text": "the obvious correct\nanswer, however slow",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 507,
+   "y": 88,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 525,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "4. Bottleneck",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n3",
+   "x": 529,
+   "y": 128,
+   "text": "what work is\nrepeated?",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 682,
+   "y": 88,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 700,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "5. Improve",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n4",
+   "x": 704,
+   "y": 128,
+   "text": "a pattern that removes\nthe repeated work",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 857,
+   "y": 88,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s5",
+   "x": 875,
+   "y": 60,
+   "width": 155,
+   "height": 56,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "6. Verify",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "n5",
+   "x": 879,
+   "y": 128,
+   "text": "test fast against brute\non many inputs",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "back1",
+   "x": 952,
+   "y": 58,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -28
+    ],
+    [
+     -350,
+     -28
+    ],
+    [
+     -350,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed",
+   "label": {
+    "text": "too slow: look again",
+    "fontSize": 13,
+    "strokeColor": "#b91c1c"
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "back2",
+   "x": 915,
+   "y": 178,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     40
+    ],
+    [
+     -838,
+     40
+    ],
+    [
+     -838,
+     -60
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed",
+   "label": {
+    "text": "wrong answer: did I understand the problem?",
+    "fontSize": 13,
+    "strokeColor": "#b91c1c"
+   }
+  }
+ ]
+}

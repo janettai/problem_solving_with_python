@@ -1,0 +1,247 @@
+{
+ "title": "Nine kinds of edge case for a list input: empty and tiny sizes, all equal, sorted or reversed, negatives and zero, extreme values, the answer at the ends, no answer, many answers, and duplicates of the answer.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Edge cases for a list input",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "e0",
+   "x": 0,
+   "y": 50,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "size",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x0",
+   "x": 14,
+   "y": 100,
+   "text": "[]   [x]   [x, y]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e1",
+   "x": 290,
+   "y": 50,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "all equal",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x1",
+   "x": 304,
+   "y": 100,
+   "text": "[4, 4, 4, 4]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e2",
+   "x": 580,
+   "y": 50,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "sorted / reversed",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x2",
+   "x": 594,
+   "y": 100,
+   "text": "[1, 2, 3]   [3, 2, 1]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e3",
+   "x": 0,
+   "y": 140,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "negatives and zero",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x3",
+   "x": 14,
+   "y": 190,
+   "text": "[-5, 0, -1]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e4",
+   "x": 290,
+   "y": 140,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "extremes",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x4",
+   "x": 304,
+   "y": 190,
+   "text": "[10\u2079, \u221210\u2079]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e5",
+   "x": 580,
+   "y": 140,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "answer at the ends",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x5",
+   "x": 594,
+   "y": 190,
+   "text": "first or last element",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e6",
+   "x": 0,
+   "y": 230,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#ffc9c9",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "no answer",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x6",
+   "x": 14,
+   "y": 280,
+   "text": "nothing qualifies",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e7",
+   "x": 290,
+   "y": 230,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "many answers",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x7",
+   "x": 304,
+   "y": 280,
+   "text": "several valid outputs",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "e8",
+   "x": 580,
+   "y": 230,
+   "width": 270,
+   "height": 72,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "duplicates of the answer",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "text",
+   "id": "x8",
+   "x": 594,
+   "y": 280,
+   "text": "[9, 9, 3]",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

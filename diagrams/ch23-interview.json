@@ -1,0 +1,129 @@
+{
+ "title": "A 45-minute interview divided into clarifying and examples (5 minutes), brute force (5), a better idea with its cost (8), writing code (15), testing by hand (7) and questions (5).",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "A 45-minute coding interview, budgeted",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "p0",
+   "x": 0,
+   "y": 60,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l0",
+   "x": 4,
+   "y": 112,
+   "text": "clarify + examples\n5 min",
+   "fontSize": 12
+  },
+  {
+   "type": "rectangle",
+   "id": "p1",
+   "x": 90,
+   "y": 60,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l1",
+   "x": 94,
+   "y": 148,
+   "text": "brute force, out loud\n5 min",
+   "fontSize": 12
+  },
+  {
+   "type": "rectangle",
+   "id": "p2",
+   "x": 180,
+   "y": 60,
+   "width": 144,
+   "height": 44,
+   "backgroundColor": "#ffd8a8",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "x": 184,
+   "y": 112,
+   "text": "better idea + cost\n8 min",
+   "fontSize": 12
+  },
+  {
+   "type": "rectangle",
+   "id": "p3",
+   "x": 324,
+   "y": 60,
+   "width": 270,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "x": 328,
+   "y": 148,
+   "text": "write the code\n15 min",
+   "fontSize": 12
+  },
+  {
+   "type": "rectangle",
+   "id": "p4",
+   "x": 594,
+   "y": 60,
+   "width": 126,
+   "height": 44,
+   "backgroundColor": "#d0bfff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l4",
+   "x": 598,
+   "y": 112,
+   "text": "test by hand\n7 min",
+   "fontSize": 12
+  },
+  {
+   "type": "rectangle",
+   "id": "p5",
+   "x": 720,
+   "y": 60,
+   "width": 90,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "l5",
+   "x": 724,
+   "y": 148,
+   "text": "questions\n5 min",
+   "fontSize": 12
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 200,
+   "text": "Most failed interviews run out of time in \"write the code\" because the idea wasn't settled first,\nor never reach \"test by hand\". Say the brute force early: it's a working answer to improve on.",
+   "fontSize": 14
+  }
+ ]
+}

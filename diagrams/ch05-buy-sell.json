@@ -1,0 +1,311 @@
+{
+ "title": "Prices 7, 1, 5, 3, 6, 4 plotted over time, with the lowest price so far (1) as a line; the best profit is selling at 6 after buying at 1, found by carrying the lowest price and the best profit through one scan.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Buy low, sell later: carry the lowest price so far",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "prices = [7, 1, 5, 3, 6, 4]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "ax",
+   "x": 40,
+   "y": 330,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     610,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "pl",
+   "x": 60,
+   "y": 330,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     -238
+    ],
+    [
+     110,
+     -34
+    ],
+    [
+     220,
+     -170
+    ],
+    [
+     330,
+     -102
+    ],
+    [
+     440,
+     -204
+    ],
+    [
+     550,
+     -136
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "d0",
+   "x": 53,
+   "y": 85,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p0",
+   "x": 52,
+   "y": 62,
+   "text": "7",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s0",
+   "x": 30,
+   "y": 344,
+   "text": "low 7\nbest 0",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d1",
+   "x": 163,
+   "y": 289,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p1",
+   "x": 162,
+   "y": 266,
+   "text": "1",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s1",
+   "x": 140,
+   "y": 344,
+   "text": "low 1\nbest 0",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d2",
+   "x": 273,
+   "y": 153,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p2",
+   "x": 272,
+   "y": 130,
+   "text": "5",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s2",
+   "x": 250,
+   "y": 344,
+   "text": "low 1\nbest 4",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d3",
+   "x": 383,
+   "y": 221,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p3",
+   "x": 382,
+   "y": 198,
+   "text": "3",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s3",
+   "x": 360,
+   "y": 344,
+   "text": "low 1\nbest 4",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d4",
+   "x": 493,
+   "y": 119,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p4",
+   "x": 492,
+   "y": 96,
+   "text": "6",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s4",
+   "x": 470,
+   "y": 344,
+   "text": "low 1\nbest 5",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d5",
+   "x": 603,
+   "y": 187,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "p5",
+   "x": 602,
+   "y": 164,
+   "text": "4",
+   "fontSize": 15,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "s5",
+   "x": 580,
+   "y": 344,
+   "text": "low 1\nbest 5",
+   "fontSize": 13,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "low",
+   "x": 60,
+   "y": 296,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     110,
+     0
+    ],
+    [
+     550,
+     0
+    ]
+   ],
+   "strokeColor": "#15803d",
+   "strokeWidth": 2,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "lowl",
+   "x": 620,
+   "y": 286,
+   "text": "lowest so far: 1",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "prof",
+   "x": 516,
+   "y": 296,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -162
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "label": {
+    "text": "sell at 6: profit 5",
+    "fontSize": 14,
+    "strokeColor": "#b91c1c"
+   }
+  }
+ ]
+}

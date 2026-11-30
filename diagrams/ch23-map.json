@@ -1,0 +1,517 @@
+{
+ "title": "A table from signals in a problem's wording to the pattern to try first, with the chapter for each: pairs to hashing or two pointers, contiguous pieces to windows and prefix sums, intervals to sorting, and so on down to dynamic programming.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "From the problem's wording to a first pattern to try",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 0,
+   "y": 50,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "pairs / \"combine to X\"",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar0",
+   "x": 332,
+   "y": 66,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b0",
+   "x": 376,
+   "y": 57,
+   "text": "hashing (6), two pointers if sorted (7)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 0,
+   "y": 90,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "contiguous subarray / substring",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar1",
+   "x": 332,
+   "y": 106,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b1",
+   "x": 376,
+   "y": 97,
+   "text": "running state (5), sliding window (8), prefix sums (9)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 0,
+   "y": 130,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "intervals, schedules",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar2",
+   "x": 332,
+   "y": 146,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 376,
+   "y": 137,
+   "text": "sort by start or end (10), greedy (21), heap (18)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 0,
+   "y": 170,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "sorted input, \"minimize the maximum\"",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar3",
+   "x": 332,
+   "y": 186,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b3",
+   "x": 376,
+   "y": 177,
+   "text": "binary search, on positions or on the answer (11)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a4",
+   "x": 0,
+   "y": 210,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "\"next greater\", brackets, nesting",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar4",
+   "x": 332,
+   "y": 226,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b4",
+   "x": 376,
+   "y": 217,
+   "text": "stack, monotonic stack/queue (14)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a5",
+   "x": 0,
+   "y": 250,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "k largest / k-th / streaming",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar5",
+   "x": 332,
+   "y": 266,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b5",
+   "x": 376,
+   "y": 257,
+   "text": "heap (18)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a6",
+   "x": 0,
+   "y": 290,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "all subsets / arrangements, n \u2264 20",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar6",
+   "x": 332,
+   "y": 306,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b6",
+   "x": 376,
+   "y": 297,
+   "text": "backtracking (16)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a7",
+   "x": 0,
+   "y": 330,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "tree input",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar7",
+   "x": 332,
+   "y": 346,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b7",
+   "x": 376,
+   "y": 337,
+   "text": "recursion: what does each call return? (17)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a8",
+   "x": 0,
+   "y": 370,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "connections, steps, grid moves",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar8",
+   "x": 332,
+   "y": 386,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b8",
+   "x": 376,
+   "y": 377,
+   "text": "BFS / DFS (19); weights: Dijkstra (20)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a9",
+   "x": 0,
+   "y": 410,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "dependencies, groups",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar9",
+   "x": 332,
+   "y": 426,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b9",
+   "x": 376,
+   "y": 417,
+   "text": "topological sort, union-find (20)",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "a10",
+   "x": 0,
+   "y": 450,
+   "width": 330,
+   "height": 32,
+   "backgroundColor": "#ffc9c9",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "min/max/count of ways, greedy fails",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar10",
+   "x": 332,
+   "y": 466,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     36,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "b10",
+   "x": 376,
+   "y": 457,
+   "text": "dynamic programming (22)",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 496,
+   "text": "Then check the constraints (chapter 2): the size of n confirms or rules out each candidate.",
+   "fontSize": 14,
+   "strokeColor": "#1e40af"
+  }
+ ]
+}

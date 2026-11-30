@@ -1,0 +1,222 @@
+{
+ "title": "Vertical walls of heights 1, 8, 6, 2, 5, 4, 8, 3, 7; the best container uses the walls of height 8 and 7, seven apart, holding 49; the shorter wall limits the area, so the algorithm always moves the shorter wall inward.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Most water: move the shorter wall inward",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "heights [1, 8, 6, 2, 5, 4, 8, 3, 7]",
+   "fontSize": 15,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "water",
+   "x": 115.0,
+   "y": 120,
+   "width": 350,
+   "height": 210,
+   "backgroundColor": "#a5d8ff",
+   "opacity": 60,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 57.0,
+   "y": 300,
+   "width": 16,
+   "height": 30,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h0",
+   "x": 60.0,
+   "y": 338,
+   "text": "1",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 107.0,
+   "y": 90,
+   "width": 16,
+   "height": 240,
+   "backgroundColor": "#343a40",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h1",
+   "x": 110.0,
+   "y": 338,
+   "text": "8",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 157.0,
+   "y": 150,
+   "width": 16,
+   "height": 180,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h2",
+   "x": 160.0,
+   "y": 338,
+   "text": "6",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 207.0,
+   "y": 270,
+   "width": 16,
+   "height": 60,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h3",
+   "x": 210.0,
+   "y": 338,
+   "text": "2",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b4",
+   "x": 257.0,
+   "y": 180,
+   "width": 16,
+   "height": 150,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h4",
+   "x": 260.0,
+   "y": 338,
+   "text": "5",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b5",
+   "x": 307.0,
+   "y": 210,
+   "width": 16,
+   "height": 120,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h5",
+   "x": 310.0,
+   "y": 338,
+   "text": "4",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b6",
+   "x": 357.0,
+   "y": 90,
+   "width": 16,
+   "height": 240,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h6",
+   "x": 360.0,
+   "y": 338,
+   "text": "8",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b7",
+   "x": 407.0,
+   "y": 240,
+   "width": 16,
+   "height": 90,
+   "backgroundColor": "#757575",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h7",
+   "x": 410.0,
+   "y": 338,
+   "text": "3",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "b8",
+   "x": 457.0,
+   "y": 120,
+   "width": 16,
+   "height": 210,
+   "backgroundColor": "#343a40",
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "h8",
+   "x": 460.0,
+   "y": 338,
+   "text": "7",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "w",
+   "x": 190,
+   "y": 94,
+   "text": "area = min(8, 7) \u00d7 7 = 49",
+   "fontSize": 15,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 510,
+   "y": 90,
+   "text": "The area is limited by the shorter wall.\nMoving the taller wall inward can only\nshrink the width without raising that limit,\nso it can't help. Move the shorter one.",
+   "fontSize": 14
+  }
+ ]
+}

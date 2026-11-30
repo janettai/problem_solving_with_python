@@ -1,0 +1,387 @@
+{
+ "title": "A single path list during combination sum: values are appended as choices are made and removed on the way back, and a copy is recorded when the remaining target reaches zero.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "One shared path: choose, explore, un-choose",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "l0",
+   "x": 0,
+   "y": 58,
+   "text": "choose 2",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "p0_0",
+   "x": 300,
+   "y": 50,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l1",
+   "x": 0,
+   "y": 98,
+   "text": "choose 2",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "p1_0",
+   "x": 300,
+   "y": 90,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p1_1",
+   "x": 336,
+   "y": 90,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "x": 0,
+   "y": 138,
+   "text": "choose 2",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "p2_0",
+   "x": 300,
+   "y": 130,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p2_1",
+   "x": 336,
+   "y": 130,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p2_2",
+   "x": 372,
+   "y": 130,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "x": 0,
+   "y": 178,
+   "text": "choose 2 \u2192 0: record a COPY",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "p3_0",
+   "x": 300,
+   "y": 170,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p3_1",
+   "x": 336,
+   "y": 170,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p3_2",
+   "x": 372,
+   "y": 170,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p3_3",
+   "x": 408,
+   "y": 170,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l4",
+   "x": 0,
+   "y": 218,
+   "text": "un-choose",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "p4_0",
+   "x": 300,
+   "y": 210,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p4_1",
+   "x": 336,
+   "y": 210,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p4_2",
+   "x": 372,
+   "y": 210,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l5",
+   "x": 0,
+   "y": 258,
+   "text": "choose 3 \u2192 too big: un-choose",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "p5_0",
+   "x": 300,
+   "y": 250,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p5_1",
+   "x": 336,
+   "y": 250,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p5_2",
+   "x": 372,
+   "y": 250,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l6",
+   "x": 0,
+   "y": 298,
+   "text": "un-choose",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "rectangle",
+   "id": "p6_0",
+   "x": 300,
+   "y": 290,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p6_1",
+   "x": 336,
+   "y": 290,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "l7",
+   "x": 0,
+   "y": 338,
+   "text": "choose 3",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "p7_0",
+   "x": 300,
+   "y": 330,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p7_1",
+   "x": 336,
+   "y": 330,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p7_2",
+   "x": 372,
+   "y": 330,
+   "width": 36,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 380,
+   "text": "The path grows on the way down and shrinks on the way back up, so every node sees exactly\nits own choices. Recording must copy the path: the list itself will keep changing.",
+   "fontSize": 14
+  }
+ ]
+}

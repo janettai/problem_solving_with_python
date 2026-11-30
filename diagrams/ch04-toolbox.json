@@ -1,0 +1,481 @@
+{
+ "title": "Twelve pseudocode structures and their Python tools: map is dict, set is set, counts are Counter, default maps are defaultdict, queues are deque, stacks are lists, priority queues are heapq, sorted search is bisect, memoization is functools.cache, infinity is math.inf, combinations come from itertools, and sorting by a key uses sorted with key.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Pseudocode structures and the Python tools that implement them",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 0,
+   "y": 50,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a0",
+   "x": 14,
+   "y": 60,
+   "text": "map",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b0",
+   "x": 14,
+   "y": 84,
+   "text": "dict",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d0",
+   "x": 14,
+   "y": 107,
+   "text": "get / set / in: O(1)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 300,
+   "y": 50,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a1",
+   "x": 314,
+   "y": 60,
+   "text": "set",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b1",
+   "x": 314,
+   "y": 84,
+   "text": "set",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d1",
+   "x": 314,
+   "y": 107,
+   "text": "add / in: O(1)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 600,
+   "y": 50,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a2",
+   "x": 614,
+   "y": 60,
+   "text": "count of each value",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b2",
+   "x": 614,
+   "y": 84,
+   "text": "Counter",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d2",
+   "x": 614,
+   "y": 107,
+   "text": "O(n) to build",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 0,
+   "y": 146,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a3",
+   "x": 14,
+   "y": 156,
+   "text": "map with a default",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b3",
+   "x": 14,
+   "y": 180,
+   "text": "defaultdict",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d3",
+   "x": 14,
+   "y": 203,
+   "text": "missing key \u2192 default",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c4",
+   "x": 300,
+   "y": 146,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a4",
+   "x": 314,
+   "y": 156,
+   "text": "queue (FIFO)",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b4",
+   "x": 314,
+   "y": 180,
+   "text": "deque",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d4",
+   "x": 314,
+   "y": 203,
+   "text": "both ends: O(1)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c5",
+   "x": 600,
+   "y": 146,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#b2f2bb",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a5",
+   "x": 614,
+   "y": 156,
+   "text": "stack (LIFO)",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b5",
+   "x": 614,
+   "y": 180,
+   "text": "list",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d5",
+   "x": 614,
+   "y": 203,
+   "text": "append / pop: O(1)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c6",
+   "x": 0,
+   "y": 242,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a6",
+   "x": 14,
+   "y": 252,
+   "text": "priority queue",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b6",
+   "x": 14,
+   "y": 276,
+   "text": "heapq",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d6",
+   "x": 14,
+   "y": 299,
+   "text": "push / pop smallest: O(log n)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c7",
+   "x": 300,
+   "y": 242,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a7",
+   "x": 314,
+   "y": 252,
+   "text": "search a sorted list",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b7",
+   "x": 314,
+   "y": 276,
+   "text": "bisect",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d7",
+   "x": 314,
+   "y": 299,
+   "text": "O(log n)",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c8",
+   "x": 600,
+   "y": 242,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#ffd8a8",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a8",
+   "x": 614,
+   "y": 252,
+   "text": "remember results",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b8",
+   "x": 614,
+   "y": 276,
+   "text": "functools.cache",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d8",
+   "x": 614,
+   "y": 299,
+   "text": "each input computed once",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c9",
+   "x": 0,
+   "y": 338,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a9",
+   "x": 14,
+   "y": 348,
+   "text": "infinity",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b9",
+   "x": 14,
+   "y": 372,
+   "text": "math.inf",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d9",
+   "x": 14,
+   "y": 395,
+   "text": "bigger than any number",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c10",
+   "x": 300,
+   "y": 338,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a10",
+   "x": 314,
+   "y": 348,
+   "text": "all pairs / subsets",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b10",
+   "x": 314,
+   "y": 372,
+   "text": "itertools",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d10",
+   "x": 314,
+   "y": 395,
+   "text": "combinations, product, \u2026",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "c11",
+   "x": 600,
+   "y": 338,
+   "width": 280,
+   "height": 80,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "a11",
+   "x": 614,
+   "y": 348,
+   "text": "sort by a key",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "b11",
+   "x": 614,
+   "y": 372,
+   "text": "sorted(\u2026, key=\u2026)",
+   "fontSize": 16,
+   "mono": true,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "text",
+   "id": "d11",
+   "x": 614,
+   "y": 395,
+   "text": "O(n log n), stable",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

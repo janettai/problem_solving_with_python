@@ -1,0 +1,376 @@
+{
+ "title": "Two range updates recorded in a difference array as +5 at 1 and -5 at 4, +2 at 2 and -2 at 6; the running sum of D gives the final array [0, 5, 7, 7, 2, 2].",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Difference array: a range update is two writes",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "add 5 to positions 1..3, then add 2 to positions 2..5, on 6 zeros",
+   "fontSize": 15,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "dl",
+   "x": 0,
+   "y": 82,
+   "text": "D",
+   "fontSize": 16,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "d0",
+   "x": 60,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di0",
+   "x": 83.0,
+   "y": 114,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d1",
+   "x": 116,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "+5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di1",
+   "x": 139.0,
+   "y": 114,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d2",
+   "x": 172,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "+2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di2",
+   "x": 195.0,
+   "y": 114,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d3",
+   "x": 228,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di3",
+   "x": 251.0,
+   "y": 114,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d4",
+   "x": 284,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "\u22125",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di4",
+   "x": 307.0,
+   "y": 114,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d5",
+   "x": 340,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di5",
+   "x": 363.0,
+   "y": 114,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "d6",
+   "x": 396,
+   "y": 70,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "\u22122",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "di6",
+   "x": 419.0,
+   "y": 114,
+   "text": "6",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "dn",
+   "x": 480,
+   "y": 80,
+   "text": "+v at l, \u2212v at r + 1",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "al",
+   "x": 0,
+   "y": 182,
+   "text": "A",
+   "fontSize": 16,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 60,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai0",
+   "x": 83.0,
+   "y": 214,
+   "text": "0",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 116,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "5",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai1",
+   "x": 139.0,
+   "y": 214,
+   "text": "1",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 172,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai2",
+   "x": 195.0,
+   "y": 214,
+   "text": "2",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 228,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "7",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai3",
+   "x": 251.0,
+   "y": 214,
+   "text": "3",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a4",
+   "x": 284,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai4",
+   "x": 307.0,
+   "y": 214,
+   "text": "4",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "a5",
+   "x": 340,
+   "y": 170,
+   "width": 56,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "ai5",
+   "x": 363.0,
+   "y": 214,
+   "text": "5",
+   "fontSize": 12,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "an",
+   "x": 420,
+   "y": 180,
+   "text": "A = running sum of D",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 250,
+   "text": "Each update costs O(1); one running sum at the end rebuilds A in O(n).",
+   "fontSize": 14
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "title": "The recursion tree of merge sort: level 0 merges n elements, level 1 two halves of n/2, level 2 four quarters, and so on for log n levels, each doing n work, for O(n log n) in total.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Counting the cost of merge sort level by level",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "l00",
+   "x": 0.0,
+   "y": 50,
+   "width": 476.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c0",
+   "x": 500,
+   "y": 58,
+   "text": "n work",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "l10",
+   "x": 0.0,
+   "y": 100,
+   "width": 236.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l11",
+   "x": 240.0,
+   "y": 100,
+   "width": 236.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/2",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c1",
+   "x": 500,
+   "y": 108,
+   "text": "2 \u00d7 n/2 = n work",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "l20",
+   "x": 0.0,
+   "y": 150,
+   "width": 116.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/4",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l21",
+   "x": 120.0,
+   "y": 150,
+   "width": 116.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/4",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l22",
+   "x": 240.0,
+   "y": 150,
+   "width": 116.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/4",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l23",
+   "x": 360.0,
+   "y": 150,
+   "width": 116.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/4",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c2",
+   "x": 500,
+   "y": 158,
+   "text": "4 \u00d7 n/4 = n work",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "l30",
+   "x": 0.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l31",
+   "x": 60.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l32",
+   "x": 120.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l33",
+   "x": 180.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l34",
+   "x": 240.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l35",
+   "x": 300.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l36",
+   "x": 360.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l37",
+   "x": 420.0,
+   "y": 200,
+   "width": 56.0,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "roughness": 0,
+   "label": {
+    "text": "n/8",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "c3",
+   "x": 500,
+   "y": 208,
+   "text": "8 \u00d7 n/8 = n work",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "d",
+   "x": 500,
+   "y": 258,
+   "text": "\u2026 log\u2082 n levels",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 290,
+   "text": "total: n work per level \u00d7 log\u2082 n levels = O(n log n)",
+   "fontSize": 15,
+   "strokeColor": "#1e40af"
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "title": "Seven questions for when you are stuck, in order: restate the problem, examine the brute force, find repeated work, consider sorting or binary search, change the viewpoint, solve an easier version, and look for two patterns combined.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "When you're stuck: questions to ask, in order",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "q0",
+   "x": 0,
+   "y": 50,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "1",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t0",
+   "x": 60,
+   "y": 56,
+   "text": "Do I really understand it? Restate it; work a tiny example by hand.",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q1",
+   "x": 0,
+   "y": 102,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "2",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t1",
+   "x": 60,
+   "y": 108,
+   "text": "What does the brute force do, and what does it cost?",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q2",
+   "x": 0,
+   "y": 154,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "3",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 60,
+   "y": 160,
+   "text": "What work does it repeat? Can I remember it instead? (map, prefix sums, table)",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q3",
+   "x": 0,
+   "y": 206,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "4",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t3",
+   "x": 60,
+   "y": 212,
+   "text": "Would sorting help? Would the answer be monotone (binary search)?",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q4",
+   "x": 0,
+   "y": 258,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "5",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t4",
+   "x": 60,
+   "y": 264,
+   "text": "Change the viewpoint: \"ending here\" instead of \"starting here\";\nprocess from the right; think about the last choice.",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q5",
+   "x": 0,
+   "y": 310,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "6",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t5",
+   "x": 60,
+   "y": 316,
+   "text": "Solve an easier version: smaller n, no duplicates, one dimension.",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q6",
+   "x": 0,
+   "y": 362,
+   "width": 46,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "7",
+    "fontSize": 16,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "t6",
+   "x": 60,
+   "y": 368,
+   "text": "Is it two patterns at once? (window + deque, sort + heap, BFS + bitmask)",
+   "fontSize": 14
+  }
+ ]
+}

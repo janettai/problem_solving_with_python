@@ -1,0 +1,250 @@
+{
+ "title": "A stack adds and removes at the same end, so the last item pushed is the first popped; a queue adds at the back and removes from the front, so items leave in arrival order.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Stack: last in, first out.   Queue: first in, first out.",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 40,
+   "y": 200,
+   "width": 60,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "a",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 40,
+   "y": 170,
+   "width": 60,
+   "height": 30,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "b",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 40,
+   "y": 140,
+   "width": 60,
+   "height": 30,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "c",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "line",
+   "id": "sbase",
+   "x": 34,
+   "y": 230,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 2,
+   "roughness": 0
+  },
+  {
+   "type": "arrow",
+   "id": "pin",
+   "x": 55,
+   "y": 90,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "pil",
+   "x": 20,
+   "y": 70,
+   "text": "push",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "pout",
+   "x": 85,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "pol",
+   "x": 80,
+   "y": 70,
+   "text": "pop",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "sl",
+   "x": 0,
+   "y": 250,
+   "text": "list: append / pop at the end, O(1)",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "q0",
+   "x": 420,
+   "y": 140,
+   "width": 60,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "a",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q1",
+   "x": 480,
+   "y": 140,
+   "width": 60,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "b",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q2",
+   "x": 540,
+   "y": 140,
+   "width": 60,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "c",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "qi",
+   "x": 680,
+   "y": 158,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -76,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "qil",
+   "x": 620,
+   "y": 118,
+   "text": "add at the back",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "qo",
+   "x": 416,
+   "y": 158,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -70,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "qol",
+   "x": 330,
+   "y": 118,
+   "text": "take from the front",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "ql",
+   "x": 420,
+   "y": 250,
+   "text": "deque: append / popleft, O(1)\n(list.pop(0) is O(n): chapter 2)",
+   "fontSize": 14
+  }
+ ]
+}

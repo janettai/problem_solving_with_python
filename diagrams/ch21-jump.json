@@ -1,0 +1,588 @@
+{
+ "title": "The jump game on [2, 3, 1, 1, 0, 4]: the farthest reachable index grows to 4, index 4 has jump 0, and index 5 lies beyond the farthest reach, so the end is unreachable.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 0,
+   "y": 0,
+   "text": "Jump game: carry the farthest reachable index",
+   "fontSize": 22
+  },
+  {
+   "type": "text",
+   "id": "t2",
+   "x": 0,
+   "y": 32,
+   "text": "each value is the maximum jump from that position",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r00",
+   "x": 0,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r01",
+   "x": 44,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r02",
+   "x": 88,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r03",
+   "x": 132,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r04",
+   "x": 176,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r05",
+   "x": 220,
+   "y": 70,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m0",
+   "x": 300,
+   "y": 78,
+   "text": "i = 0: farthest = max(\u2026, 0 + 2) = 2",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "r10",
+   "x": 0,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r11",
+   "x": 44,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r12",
+   "x": 88,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r13",
+   "x": 132,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r14",
+   "x": 176,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r15",
+   "x": 220,
+   "y": 114,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m1",
+   "x": 300,
+   "y": 122,
+   "text": "i = 1: farthest = max(\u2026, 1 + 3) = 4",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "r20",
+   "x": 0,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r21",
+   "x": 44,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r22",
+   "x": 88,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r23",
+   "x": 132,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r24",
+   "x": 176,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r25",
+   "x": 220,
+   "y": 158,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m2",
+   "x": 300,
+   "y": 166,
+   "text": "i = 2: farthest = max(\u2026, 2 + 1) = 4",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "r30",
+   "x": 0,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r31",
+   "x": 44,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r32",
+   "x": 88,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r33",
+   "x": 132,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r34",
+   "x": 176,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r35",
+   "x": 220,
+   "y": 202,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m3",
+   "x": 300,
+   "y": 210,
+   "text": "i = 3: farthest = max(\u2026, 3 + 1) = 4",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "r40",
+   "x": 0,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r41",
+   "x": 44,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r42",
+   "x": 88,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r43",
+   "x": 132,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r44",
+   "x": 176,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r45",
+   "x": 220,
+   "y": 246,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m4",
+   "x": 300,
+   "y": 254,
+   "text": "i = 4: farthest = max(\u2026, 4 + 0) = 4",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "r50",
+   "x": 0,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r51",
+   "x": 44,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r52",
+   "x": 88,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r53",
+   "x": 132,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r54",
+   "x": 176,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "0",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r55",
+   "x": 220,
+   "y": 290,
+   "width": 44,
+   "height": 36,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "4",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "m5",
+   "x": 300,
+   "y": 298,
+   "text": "i = 5 > farthest = 4: unreachable \u2192 false",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 0,
+   "y": 340,
+   "text": "green: reachable so far. Index 4 holds 0 and nothing reaches past it, so index 5 can't be reached.",
+   "fontSize": 14
+  }
+ ]
+}
